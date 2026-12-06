@@ -5,13 +5,13 @@
 63.6% монет в плюсе на test). Капитал поровну разбит на 101 монет,
 каждая торгуется независимо одинаковыми правилами.
 
-Последняя проверка: **2026-12-06 09:51:53 UTC**
+Последняя проверка: **2026-12-06 18:30:39 UTC**
 
 ## Портфель
 
 | Стартовый капитал | Текущий | Результат |
 |---|---|---|
-| 300.00 USDT | 291.0256 USDT | -2.99% |
+| 300.00 USDT | 288.3528 USDT | -3.88% |
 
 ## По монетам
 
@@ -29,7 +29,6 @@
 | APEUSDT | +11.54% | 3 | SHORT @ 0.0463 |
 | XRPUSDT | +10.50% | 5 | — |
 | ARBUSDT | +8.17% | 3 | — |
-| AAVEUSDT | +7.37% | 3 | SHORT @ 74.9800 |
 | INJUSDT | +7.13% | 2 | — |
 | ICPUSDT | +6.56% | 6 | — |
 | SYRUPUSDT | +6.20% | 3 | — |
@@ -38,7 +37,6 @@
 | ZECUSDT | +4.75% | 6 | — |
 | GLMUSDT | +4.74% | 2 | — |
 | IMXUSDT | +4.64% | 5 | — |
-| BTCUSDT | +4.45% | 8 | SHORT @ 43995.2800 |
 | XPLUSDT | +3.61% | 5 | — |
 | SKRUSDT | +3.32% | 4 | — |
 | UNIUSDT | +2.56% | 6 | — |
@@ -52,20 +50,21 @@
 | SANDUSDT | +0.07% | 4 | — |
 | TIAUSDT | +0.00% | 0 | — |
 | GRTUSDT | +0.00% | 0 | — |
-| AXSUSDT | +0.00% | 0 | SHORT @ 0.4820 |
 | EGLDUSDT | +0.00% | 0 | — |
 | ZKUSDT | +0.00% | 0 | — |
 | TRUMPUSDT | -0.09% | 5 | — |
-| BCHUSDT | -0.31% | 5 | SHORT @ 168.1000 |
 | ETHUSDT | -0.57% | 9 | — |
 | HYPEUSDT | -0.84% | 2 | — |
 | MANAUSDT | -1.32% | 7 | — |
 | APTUSDT | -1.36% | 8 | — |
 | ENAUSDT | -1.40% | 5 | — |
+| BCHUSDT | -1.64% | 6 | — |
+| BTCUSDT | -1.70% | 9 | — |
 | ATOMUSDT | -1.76% | 3 | — |
 | FILUSDT | -1.97% | 5 | — |
 | AIUSDT | -2.44% | 3 | — |
 | JASMYUSDT | -2.70% | 5 | — |
+| AAVEUSDT | -2.81% | 4 | — |
 | BNBUSDT | -3.03% | 3 | — |
 | 2ZUSDT | -3.45% | 4 | — |
 | HBARUSDT | -3.79% | 5 | — |
@@ -74,7 +73,6 @@
 | PUMPUSDT | -4.20% | 2 | — |
 | MORPHOUSDT | -4.35% | 3 | — |
 | FETUSDT | -4.56% | 1 | — |
-| TAOUSDT | -4.67% | 4 | SHORT @ 140.9000 |
 | TRXUSDT | -5.48% | 8 | — |
 | BATUSDT | -6.76% | 2 | — |
 | ZAMAUSDT | -6.93% | 2 | — |
@@ -85,19 +83,14 @@
 | ENSUSDT | -8.55% | 3 | — |
 | PYTHUSDT | -8.78% | 2 | — |
 | ETCUSDT | -8.88% | 3 | — |
-| CHZUSDT | -8.99% | 4 | SHORT @ 0.0067 |
 | SUIUSDT | -9.05% | 9 | — |
-| XTZUSDT | -9.13% | 4 | SHORT @ 0.1827 |
-| PENDLEUSDT | -9.65% | 3 | SHORT @ 0.9380 |
+| AXSUSDT | -9.35% | 1 | — |
 | ALGOUSDT | -9.78% | 4 | — |
-| LDOUSDT | -9.84% | 4 | SHORT @ 0.1780 |
 | RAYUSDT | -9.98% | 2 | — |
 | DOTUSDT | -9.98% | 6 | — |
 | CRVUSDT | -10.28% | 5 | — |
 | WLFIUSDT | -10.80% | 3 | SHORT @ 0.0078 |
-| SHIBUSDT | -11.01% | 4 | SHORT @ 0.0000 |
 | VETUSDT | -11.12% | 3 | — |
-| WLDUSDT | -11.26% | 3 | SHORT @ 0.1850 |
 | BONKUSDT | -11.39% | 7 | — |
 | METUSDT | -11.70% | 2 | — |
 | PEPEUSDT | -11.98% | 2 | — |
@@ -105,16 +98,23 @@
 | VIRTUALUSDT | -12.48% | 4 | — |
 | STXUSDT | -12.55% | 4 | — |
 | SOLUSDT | -13.45% | 4 | — |
+| XTZUSDT | -14.09% | 5 | — |
 | ONDOUSDT | -14.20% | 8 | SHORT @ 0.2193 |
-| SEIUSDT | -14.42% | 5 | SHORT @ 0.0279 |
+| PENDLEUSDT | -14.26% | 4 | — |
+| TAOUSDT | -14.40% | 5 | — |
 | ADAUSDT | -14.53% | 7 | — |
+| CHZUSDT | -15.24% | 5 | — |
 | ASTERUSDT | -16.53% | 4 | — |
-| AVAXUSDT | -16.85% | 9 | SHORT @ 5.2960 |
 | EIGENUSDT | -17.23% | 7 | — |
+| SHIBUSDT | -17.65% | 5 | — |
 | OPUSDT | -18.46% | 7 | — |
+| LDOUSDT | -19.29% | 5 | — |
 | WIFUSDT | -20.72% | 5 | — |
+| WLDUSDT | -21.41% | 4 | — |
 | RENDERUSDT | -22.13% | 6 | — |
 | QNTUSDT | -22.40% | 5 | — |
+| AVAXUSDT | -22.51% | 10 | — |
+| SEIUSDT | -22.92% | 6 | — |
 | DOGEUSDT | -24.08% | 6 | — |
 | GRASSUSDT | -27.35% | 4 | — |
 | COMPUSDT | -28.00% | 2 | — |
