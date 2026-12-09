@@ -5,13 +5,13 @@
 63.6% монет в плюсе на test). Капитал поровну разбит на 100 монет,
 каждая торгуется независимо одинаковыми правилами.
 
-Последняя проверка: **2026-12-09 00:03:59 UTC**
+Последняя проверка: **2026-12-09 11:10:05 UTC**
 
 ## Портфель
 
 | Стартовый капитал | Текущий | Результат |
 |---|---|---|
-| 300.00 USDT | 305.3096 USDT | +1.77% |
+| 300.00 USDT | 304.4128 USDT | +1.47% |
 
 ## По монетам
 
@@ -36,13 +36,13 @@
 | ZROUSDT | +11.71% | 6 | — |
 | MORPHOUSDT | +10.70% | 2 | — |
 | INJUSDT | +9.14% | 6 | — |
-| ENAUSDT | +8.71% | 6 | LONG @ 0.1053 |
 | JASMYUSDT | +8.47% | 4 | — |
 | AXSUSDT | +8.24% | 4 | — |
 | WIFUSDT | +7.57% | 6 | — |
 | ZAMAUSDT | +7.48% | 7 | — |
 | POLUSDT | +7.22% | 5 | — |
 | AVAXUSDT | +6.84% | 5 | — |
+| ENAUSDT | +6.64% | 7 | — |
 | TAOUSDT | +6.18% | 5 | — |
 | EDGEUSDT | +6.10% | 5 | LONG @ 0.1551 |
 | CHZUSDT | +5.72% | 2 | — |
@@ -68,7 +68,6 @@
 | EIGENUSDT | -0.33% | 4 | — |
 | BNBUSDT | -0.67% | 4 | — |
 | CRVUSDT | -0.80% | 2 | LONG @ 0.1320 |
-| STXUSDT | -0.85% | 7 | LONG @ 0.2184 |
 | BONKUSDT | -1.22% | 8 | — |
 | SOLUSDT | -1.40% | 5 | — |
 | CAKEUSDT | -1.53% | 5 | — |
@@ -79,10 +78,10 @@
 | FETUSDT | -3.22% | 5 | — |
 | NEARUSDT | -4.10% | 5 | — |
 | ZENUSDT | -4.14% | 2 | — |
-| KITEUSDT | -4.50% | 7 | — |
-| BCHUSDT | -5.14% | 6 | LONG @ 190.4000 |
+| KITEUSDT | -4.50% | 7 | LONG @ 0.1019 |
 | OPUSDT | -5.16% | 4 | — |
 | BTCUSDT | -5.56% | 6 | — |
+| STXUSDT | -5.91% | 8 | — |
 | ETHUSDT | -6.57% | 4 | — |
 | AAVEUSDT | -6.63% | 5 | — |
 | ETCUSDT | -6.83% | 4 | — |
@@ -94,9 +93,9 @@
 | DOGEUSDT | -8.20% | 5 | — |
 | VIRTUALUSDT | -8.44% | 3 | — |
 | VETUSDT | -8.73% | 4 | — |
-| AWEUSDT | -9.13% | 9 | LONG @ 0.0435 |
+| BCHUSDT | -8.97% | 7 | — |
 | SHIBUSDT | -9.28% | 5 | LONG @ 0.0000 |
-| SYRUPUSDT | -10.52% | 5 | — |
+| SYRUPUSDT | -10.52% | 5 | LONG @ 0.0771 |
 | MONUSDT | -11.08% | 5 | — |
 | ASTERUSDT | -11.16% | 4 | — |
 | XRPUSDT | -11.54% | 7 | — |
@@ -107,15 +106,16 @@
 | XPLUSDT | -13.78% | 4 | — |
 | MANAUSDT | -14.09% | 6 | — |
 | LINKUSDT | -14.16% | 8 | — |
-| LTCUSDT | -14.49% | 5 | LONG @ 35.9600 |
 | PYTHUSDT | -15.09% | 7 | — |
 | SKRUSDT | -15.40% | 7 | LONG @ 0.0088 |
-| RAYUSDT | -16.17% | 6 | LONG @ 1.2792 |
+| AWEUSDT | -15.77% | 10 | — |
 | BATUSDT | -17.44% | 9 | — |
 | PUMPUSDT | -17.48% | 4 | — |
-| GLMUSDT | -17.99% | 5 | LONG @ 0.0791 |
+| LTCUSDT | -18.20% | 6 | — |
 | ETHFIUSDT | -18.77% | 6 | — |
+| GLMUSDT | -19.30% | 6 | — |
 | ALGOUSDT | -19.59% | 8 | — |
+| RAYUSDT | -23.46% | 7 | — |
 | ZECUSDT | -25.02% | 8 | — |
 
 Лог сделок — [trend_paper_trades_log.jsonl](trend_paper_trades_log.jsonl).
