@@ -8,118 +8,118 @@
 после комиссии ни на одной монете при бэктесте — это сравнение с трендовым
 ботом, а не рекомендация.
 
-Последняя проверка: **2026-12-15 04:59:51 UTC**
+Последняя проверка: **2026-12-16 01:05:44 UTC**
 
 ## Портфель
 
 | Стартовый капитал | Текущий баланс | Результат | Сделок всего |
 |---|---|---|---|
-| 300.00 USDT | 274.3602 USDT | -8.55% | 2274 |
+| 300.00 USDT | 272.3456 USDT | -9.22% | 2315 |
 
 ## По монетам
 
 | Монета | Результат | Сделок | Позиция |
 |---|---|---|---|
-| ETHFIUSDT | +27.02% | 26 | LONG @ 0.340900 |
+| ETHFIUSDT | +22.93% | 27 | — |
 | STRKUSDT | +19.08% | 25 | — |
-| MORPHOUSDT | +15.63% | 21 | LONG @ 1.269900 |
-| KMNOUSDT | +12.06% | 25 | LONG @ 0.017880 |
+| MORPHOUSDT | +14.76% | 22 | — |
+| KMNOUSDT | +11.77% | 26 | — |
 | SUSDT | +10.05% | 30 | — |
+| GRASSUSDT | +8.26% | 20 | — |
 | SKRUSDT | +6.44% | 16 | — |
-| AVAXUSDT | +6.34% | 27 | LONG @ 5.617000 |
-| GRASSUSDT | +5.27% | 19 | — |
+| ZROUSDT | +5.62% | 23 | — |
 | ZECUSDT | +5.09% | 26 | — |
-| ZROUSDT | +4.43% | 22 | LONG @ 0.601000 |
 | HBARUSDT | +3.78% | 26 | — |
 | STXUSDT | +2.95% | 16 | — |
-| BATUSDT | +2.61% | 21 | LONG @ 0.056290 |
+| AVAXUSDT | +2.90% | 28 | — |
+| BATUSDT | +2.04% | 22 | — |
 | COMPUSDT | +1.63% | 25 | — |
-| MANAUSDT | +1.61% | 20 | LONG @ 0.048430 |
-| APTUSDT | +1.02% | 22 | LONG @ 0.318500 |
 | POLUSDT | +0.94% | 28 | — |
 | ENSUSDT | +0.88% | 20 | — |
+| APTUSDT | +0.82% | 23 | — |
 | VETUSDT | +0.68% | 29 | — |
 | INJUSDT | +0.58% | 23 | — |
-| LDOUSDT | +0.29% | 22 | LONG @ 0.183400 |
-| PEPEUSDT | +0.13% | 24 | LONG @ 0.000003 |
 | EGLDUSDT | +0.00% | 0 | — |
 | ZENUSDT | -0.18% | 24 | — |
-| FARTCOINUSDT | -0.69% | 24 | LONG @ 0.055800 |
-| BNBUSDT | -0.84% | 26 | LONG @ 439.980000 |
+| MANAUSDT | -1.32% | 21 | — |
+| PEPEUSDT | -1.47% | 25 | — |
+| ARBUSDT | -1.66% | 28 | — |
 | GRTUSDT | -1.80% | 1 | — |
-| VIRTUALUSDT | -1.96% | 22 | LONG @ 0.254100 |
 | BCHUSDT | -2.39% | 12 | — |
+| LDOUSDT | -2.42% | 23 | — |
 | AWEUSDT | -2.56% | 16 | — |
-| GLMUSDT | -2.92% | 20 | LONG @ 0.076100 |
+| ENAUSDT | -2.74% | 27 | — |
 | QNTUSDT | -3.02% | 23 | — |
 | RAYUSDT | -3.09% | 25 | — |
 | PENGUUSDT | -3.10% | 25 | — |
-| JTOUSDT | -3.53% | 22 | LONG @ 0.150500 |
 | XRPUSDT | -3.55% | 27 | — |
 | TAOUSDT | -3.82% | 18 | — |
 | TRUMPUSDT | -3.92% | 20 | — |
 | APEUSDT | -4.04% | 26 | — |
-| ARBUSDT | -4.33% | 27 | LONG @ 0.094950 |
+| JTOUSDT | -4.17% | 23 | — |
+| BNBUSDT | -4.36% | 27 | — |
 | RENDERUSDT | -4.74% | 23 | — |
 | KITEUSDT | -4.75% | 24 | — |
+| DOTUSDT | -4.88% | 26 | — |
 | WIFUSDT | -5.00% | 25 | — |
 | CHZUSDT | -5.05% | 22 | — |
-| ENAUSDT | -5.26% | 26 | LONG @ 0.098280 |
-| DOTUSDT | -5.63% | 25 | LONG @ 0.536100 |
-| UNIUSDT | -6.22% | 23 | LONG @ 3.844000 |
+| FARTCOINUSDT | -6.05% | 25 | — |
+| VIRTUALUSDT | -6.70% | 23 | — |
 | FILUSDT | -6.91% | 24 | — |
 | PAXGUSDT | -7.08% | 25 | — |
+| GLMUSDT | -7.33% | 21 | — |
 | NEARUSDT | -7.67% | 26 | — |
 | 2ZUSDT | -7.95% | 26 | — |
+| METUSDT | -8.22% | 26 | — |
 | ETCUSDT | -8.33% | 24 | — |
 | ALGOUSDT | -8.34% | 21 | — |
 | ZKUSDT | -8.77% | 26 | — |
-| METUSDT | -9.35% | 25 | LONG @ 0.151700 |
+| UNIUSDT | -9.07% | 24 | — |
 | XTZUSDT | -9.53% | 18 | — |
-| SEIUSDT | -9.94% | 25 | LONG @ 0.028770 |
 | ASTERUSDT | -10.02% | 20 | — |
-| BTCUSDT | -10.07% | 19 | LONG @ 45336.160000 |
 | XLMUSDT | -10.32% | 22 | — |
 | SNXUSDT | -10.48% | 22 | — |
+| SEIUSDT | -11.34% | 26 | — |
+| BTCUSDT | -11.75% | 20 | — |
 | MONUSDT | -11.78% | 26 | — |
 | LTCUSDT | -11.85% | 22 | — |
-| JASMYUSDT | -11.87% | 25 | LONG @ 0.002632 |
 | ONDOUSDT | -11.88% | 25 | — |
-| XPLUSDT | -12.14% | 23 | LONG @ 0.024830 |
-| OPUSDT | -13.49% | 20 | LONG @ 0.060630 |
 | AIUSDT | -14.07% | 20 | — |
+| JASMYUSDT | -14.12% | 26 | — |
 | ETHUSDT | -14.29% | 25 | — |
+| XPLUSDT | -14.47% | 24 | LONG @ 0.023330 |
 | CRVUSDT | -14.48% | 24 | — |
 | MINAUSDT | -14.50% | 22 | — |
 | LINKUSDT | -14.56% | 25 | — |
 | AAVEUSDT | -14.70% | 23 | — |
 | SHIBUSDT | -14.80% | 18 | — |
-| BONKUSDT | -14.87% | 19 | LONG @ 0.000002 |
-| CAKEUSDT | -15.46% | 24 | LONG @ 1.366000 |
+| EIGENUSDT | -15.66% | 18 | — |
 | ADAUSDT | -15.67% | 26 | — |
 | SUIUSDT | -15.71% | 29 | — |
-| ZAMAUSDT | -16.04% | 30 | LONG @ 0.033275 |
 | ICPUSDT | -16.36% | 20 | — |
-| EIGENUSDT | -17.40% | 17 | LONG @ 0.060700 |
+| OPUSDT | -16.37% | 21 | — |
 | HYPEUSDT | -17.76% | 25 | — |
+| CAKEUSDT | -18.35% | 25 | — |
 | 1INCHUSDT | -18.58% | 17 | — |
-| PYTHUSDT | -19.97% | 14 | LONG @ 0.039780 |
-| SKYUSDT | -20.43% | 23 | LONG @ 0.041980 |
-| ATOMUSDT | -20.92% | 27 | LONG @ 0.959000 |
+| BONKUSDT | -18.71% | 20 | — |
+| ZAMAUSDT | -19.57% | 31 | — |
+| SKYUSDT | -20.62% | 24 | — |
 | SYRUPUSDT | -21.03% | 26 | — |
-| SANDUSDT | -22.80% | 21 | LONG @ 0.026970 |
-| TIAUSDT | -23.16% | 25 | LONG @ 0.230900 |
+| PYTHUSDT | -21.18% | 15 | — |
+| ATOMUSDT | -23.39% | 28 | — |
 | AXSUSDT | -24.50% | 22 | — |
-| IMXUSDT | -25.24% | 21 | LONG @ 0.068100 |
+| SANDUSDT | -25.47% | 22 | — |
+| TIAUSDT | -26.08% | 26 | — |
+| IMXUSDT | -26.16% | 22 | — |
 | WLFIUSDT | -26.71% | 24 | — |
-| PUMPUSDT | -27.98% | 23 | LONG @ 0.002328 |
 | DOGEUSDT | -28.13% | 21 | — |
-| SOLUSDT | -29.25% | 24 | LONG @ 55.240000 |
+| SOLUSDT | -29.10% | 25 | — |
 | EDGEUSDT | -29.79% | 28 | — |
-| FETUSDT | -31.16% | 28 | LONG @ 0.081900 |
+| FETUSDT | -31.13% | 29 | — |
+| PUMPUSDT | -31.31% | 24 | — |
 | AEROUSDT | -32.71% | 24 | — |
-| PENDLEUSDT | -34.47% | 28 | LONG @ 0.917000 |
-| WLDUSDT | -35.49% | 28 | LONG @ 0.200500 |
+| PENDLEUSDT | -38.24% | 29 | — |
+| WLDUSDT | -39.28% | 29 | LONG @ 0.186100 |
 
 ## Конфигурация
 
