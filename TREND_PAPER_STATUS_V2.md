@@ -5,7 +5,7 @@
 63.6% монет в плюсе на test). Капитал поровну разбит на 100 монет,
 каждая торгуется независимо одинаковыми правилами.
 
-Последняя проверка: **2026-12-18 16:10:28 UTC**
+Последняя проверка: **2026-12-18 21:04:37 UTC**
 
 ## Портфель
 
@@ -28,7 +28,7 @@
 | APEUSDT | +22.76% | 7 | — |
 | ARBUSDT | +19.84% | 3 | — |
 | AEROUSDT | +19.38% | 4 | LONG @ 0.3510 |
-| WLDUSDT | +19.12% | 7 | — |
+| WLDUSDT | +19.12% | 7 | LONG @ 0.2338 |
 | PEPEUSDT | +18.85% | 9 | — |
 | EDGEUSDT | +16.90% | 6 | — |
 | ZKUSDT | +14.58% | 3 | — |
@@ -50,7 +50,7 @@
 | TAOUSDT | +6.18% | 5 | — |
 | CHZUSDT | +5.72% | 2 | — |
 | JTOUSDT | +5.40% | 4 | — |
-| LDOUSDT | +5.31% | 3 | — |
+| LDOUSDT | +5.31% | 3 | LONG @ 0.2114 |
 | PENDLEUSDT | +4.90% | 1 | — |
 | WIFUSDT | +4.54% | 7 | — |
 | UNIUSDT | +3.97% | 5 | — |
@@ -87,7 +87,7 @@
 | 2ZUSDT | -7.86% | 8 | — |
 | KMNOUSDT | -8.15% | 7 | — |
 | DOGEUSDT | -8.20% | 5 | — |
-| VIRTUALUSDT | -8.44% | 3 | — |
+| VIRTUALUSDT | -8.44% | 3 | LONG @ 0.2944 |
 | VETUSDT | -8.73% | 4 | — |
 | BCHUSDT | -8.97% | 7 | — |
 | AAVEUSDT | -9.76% | 6 | — |
@@ -106,16 +106,16 @@
 | LINKUSDT | -14.16% | 8 | — |
 | PYTHUSDT | -15.09% | 7 | — |
 | AWEUSDT | -15.77% | 10 | LONG @ 0.0427 |
-| PUMPUSDT | -17.48% | 4 | — |
+| PUMPUSDT | -17.48% | 4 | LONG @ 0.0027 |
 | FILUSDT | -18.18% | 9 | — |
 | LTCUSDT | -18.20% | 6 | — |
 | XPLUSDT | -19.02% | 5 | — |
-| BATUSDT | -19.27% | 10 | — |
+| BATUSDT | -19.27% | 10 | LONG @ 0.0648 |
 | GLMUSDT | -19.30% | 6 | — |
 | SKRUSDT | -20.85% | 9 | — |
 | ALGOUSDT | -22.76% | 9 | LONG @ 0.1026 |
 | ETHFIUSDT | -22.93% | 7 | — |
-| RAYUSDT | -23.46% | 7 | — |
+| RAYUSDT | -23.46% | 7 | LONG @ 1.2520 |
 | ZECUSDT | -25.02% | 8 | — |
 
 Лог сделок — [trend_paper_trades_log.jsonl](trend_paper_trades_log.jsonl).
