@@ -1,8 +1,8 @@
 {
   "BTCUSDT": {
-    "balance_usdt": 0.5950007333171251,
+    "balance_usdt": 0.5951945126232266,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687240000,
     "position": null,
     "trades": [
       {
@@ -13648,14 +13648,41 @@
         "adx_at_entry": 16.949731913145055,
         "rsi_at_entry": 30.558570468591995,
         "paper": true
+      },
+      {
+        "symbol": "BTCUSDT",
+        "side": "LONG",
+        "entry_price": 47126.02,
+        "exit_price": 47235.62,
+        "entry_ts": 1797681600000,
+        "exit_ts": 1797682500000,
+        "entry_time": "2026-12-19T12:00:00+00:00",
+        "exit_time": "2026-12-19T12:15:00+00:00",
+        "bars_held": 15,
+        "pnl_pct": 0.03256791046645957,
+        "pnl_usdt": 0.00019377930610153804,
+        "balance_after": 0.5951945126232266,
+        "exit_reason": "\u0446\u0435\u043b\u044c",
+        "adx_at_entry": 20.171788743301448,
+        "rsi_at_entry": 33.08876836539062,
+        "paper": true
       }
     ]
   },
   "ETHUSDT": {
     "balance_usdt": 0.6252055285835847,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
-    "position": null,
+    "last_processed_ts": 1797687240000,
+    "position": {
+      "side": "LONG",
+      "entry_price": 1558.35,
+      "entry_ts": 1797687000000,
+      "target": 1562.4274999999998,
+      "stop": 1551.8791437969926,
+      "bars_held": 4,
+      "adx_at_entry": 18.000508951073762,
+      "rsi_at_entry": 30.124041611870368
+    },
     "trades": [
       {
         "symbol": "ETHUSDT",
@@ -27016,9 +27043,9 @@
     ]
   },
   "BNBUSDT": {
-    "balance_usdt": 0.6757475784039163,
+    "balance_usdt": 0.6753778420781082,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687240000,
     "position": null,
     "trades": [
       {
@@ -40394,14 +40421,41 @@
         "adx_at_entry": 22.983470328148776,
         "rsi_at_entry": 29.741358566279672,
         "paper": true
+      },
+      {
+        "symbol": "BNBUSDT",
+        "side": "LONG",
+        "entry_price": 454.28,
+        "exit_price": 454.94,
+        "entry_ts": 1797681600000,
+        "exit_ts": 1797682800000,
+        "entry_time": "2026-12-19T12:00:00+00:00",
+        "exit_time": "2026-12-19T12:20:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.05471515364972593,
+        "pnl_usdt": -0.0003697363258080566,
+        "balance_after": 0.6753778420781082,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 22.870573940584798,
+        "rsi_at_entry": 25.970967301131125,
+        "paper": true
       }
     ]
   },
   "XRPUSDT": {
-    "balance_usdt": 0.6887394037497577,
+    "balance_usdt": 0.6862464258222455,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
-    "position": null,
+    "last_processed_ts": 1797687240000,
+    "position": {
+      "side": "LONG",
+      "entry_price": 0.7946,
+      "entry_ts": 1797687060000,
+      "target": 0.796945,
+      "stop": 0.7911094986033522,
+      "bars_held": 3,
+      "adx_at_entry": 17.0549288433374,
+      "rsi_at_entry": 29.321377605395213
+    },
     "trades": [
       {
         "symbol": "XRPUSDT",
@@ -54028,14 +54082,59 @@
         "adx_at_entry": 24.02633407946672,
         "rsi_at_entry": 34.594063512478385,
         "paper": true
+      },
+      {
+        "symbol": "XRPUSDT",
+        "side": "LONG",
+        "entry_price": 0.795,
+        "exit_price": 0.7967,
+        "entry_ts": 1797677460000,
+        "exit_ts": 1797677820000,
+        "entry_time": "2026-12-19T10:51:00+00:00",
+        "exit_time": "2026-12-19T10:57:00+00:00",
+        "bars_held": 6,
+        "pnl_pct": 0.013836477987411777,
+        "pnl_usdt": 9.52972759904469e-05,
+        "balance_after": 0.6888347010257482,
+        "exit_reason": "\u0446\u0435\u043b\u044c",
+        "adx_at_entry": 11.229336678661287,
+        "rsi_at_entry": 34.575433426572246,
+        "paper": true
+      },
+      {
+        "symbol": "XRPUSDT",
+        "side": "LONG",
+        "entry_price": 0.7966,
+        "exit_price": 0.7952,
+        "entry_ts": 1797682920000,
+        "exit_ts": 1797684120000,
+        "entry_time": "2026-12-19T12:22:00+00:00",
+        "exit_time": "2026-12-19T12:42:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.3757469244288171,
+        "pnl_usdt": -0.002588275203502688,
+        "balance_after": 0.6862464258222455,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 23.111732079079676,
+        "rsi_at_entry": 31.281892837521895,
+        "paper": true
       }
     ]
   },
   "SOLUSDT": {
-    "balance_usdt": 0.7118010722787294,
+    "balance_usdt": 0.7106139488957262,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
-    "position": null,
+    "last_processed_ts": 1797687240000,
+    "position": {
+      "side": "LONG",
+      "entry_price": 60.12,
+      "entry_ts": 1797686700000,
+      "target": 60.28649999999999,
+      "stop": 59.85338417151264,
+      "bars_held": 9,
+      "adx_at_entry": 20.43722887951096,
+      "rsi_at_entry": 29.234238578633864
+    },
     "trades": [
       {
         "symbol": "SOLUSDT",
@@ -68328,13 +68427,31 @@
         "adx_at_entry": 18.102556682985114,
         "rsi_at_entry": 30.1832869483208,
         "paper": true
+      },
+      {
+        "symbol": "SOLUSDT",
+        "side": "LONG",
+        "entry_price": 60.2,
+        "exit_price": 60.22,
+        "entry_ts": 1797683640000,
+        "exit_ts": 1797684840000,
+        "entry_time": "2026-12-19T12:34:00+00:00",
+        "exit_time": "2026-12-19T12:54:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.16677740863788038,
+        "pnl_usdt": -0.0011871233830031969,
+        "balance_after": 0.7106139488957262,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 20.84578180753371,
+        "rsi_at_entry": 31.770354280711942,
+        "paper": true
       }
     ]
   },
   "ZECUSDT": {
-    "balance_usdt": 0.8532924704873578,
+    "balance_usdt": 0.8394725305918753,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687240000,
     "position": null,
     "trades": [
       {
@@ -81656,13 +81773,49 @@
         "adx_at_entry": 20.84771339516033,
         "rsi_at_entry": 34.97485010022173,
         "paper": true
+      },
+      {
+        "symbol": "ZECUSDT",
+        "side": "LONG",
+        "entry_price": 676.88,
+        "exit_price": 672.74,
+        "entry_ts": 1797680460000,
+        "exit_ts": 1797681600000,
+        "entry_time": "2026-12-19T11:41:00+00:00",
+        "exit_time": "2026-12-19T12:00:00+00:00",
+        "bars_held": 19,
+        "pnl_pct": -0.8116298309892427,
+        "pnl_usdt": -0.006925576236060493,
+        "balance_after": 0.8463668942512973,
+        "exit_reason": "\u0441\u0442\u043e\u043f",
+        "adx_at_entry": 22.056750115816033,
+        "rsi_at_entry": 34.135549742567136,
+        "paper": true
+      },
+      {
+        "symbol": "ZECUSDT",
+        "side": "LONG",
+        "entry_price": 672.0,
+        "exit_price": 667.87,
+        "entry_ts": 1797686220000,
+        "exit_ts": 1797687060000,
+        "entry_time": "2026-12-19T13:17:00+00:00",
+        "exit_time": "2026-12-19T13:31:00+00:00",
+        "bars_held": 14,
+        "pnl_pct": -0.8145833333333328,
+        "pnl_usdt": -0.006894363659421976,
+        "balance_after": 0.8394725305918753,
+        "exit_reason": "\u0441\u0442\u043e\u043f",
+        "adx_at_entry": 17.517385595149474,
+        "rsi_at_entry": 34.40410089273024,
+        "paper": true
       }
     ]
   },
   "HYPEUSDT": {
-    "balance_usdt": 0.6870428807403544,
+    "balance_usdt": 0.6832972532754348,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687240000,
     "position": null,
     "trades": [
       {
@@ -95632,14 +95785,41 @@
         "adx_at_entry": 22.486683052636646,
         "rsi_at_entry": 32.11865311436908,
         "paper": true
+      },
+      {
+        "symbol": "HYPEUSDT",
+        "side": "LONG",
+        "entry_price": 66.342,
+        "exit_price": 66.113,
+        "entry_ts": 1797680820000,
+        "exit_ts": 1797681600000,
+        "entry_time": "2026-12-19T11:47:00+00:00",
+        "exit_time": "2026-12-19T12:00:00+00:00",
+        "bars_held": 13,
+        "pnl_pct": -0.5451810316240078,
+        "pnl_usdt": -0.0037456274649195764,
+        "balance_after": 0.6832972532754348,
+        "exit_reason": "\u0441\u0442\u043e\u043f",
+        "adx_at_entry": 23.999407536600646,
+        "rsi_at_entry": 33.96551261126558,
+        "paper": true
       }
     ]
   },
   "DOGEUSDT": {
-    "balance_usdt": 0.858946637062472,
+    "balance_usdt": 0.8562025231944851,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
-    "position": null,
+    "last_processed_ts": 1797687240000,
+    "position": {
+      "side": "LONG",
+      "entry_price": 0.05,
+      "entry_ts": 1797687240000,
+      "target": 0.05013050000000001,
+      "stop": 0.04977250054945122,
+      "bars_held": 0,
+      "adx_at_entry": 20.265913201487695,
+      "rsi_at_entry": 33.06600495656015
+    },
     "trades": [
       {
         "symbol": "DOGEUSDT",
@@ -108888,13 +109068,31 @@
         "adx_at_entry": 18.974763921962683,
         "rsi_at_entry": 29.73148779821041,
         "paper": true
+      },
+      {
+        "symbol": "DOGEUSDT",
+        "side": "LONG",
+        "entry_price": 0.05022,
+        "exit_price": 0.05016,
+        "entry_ts": 1797680820000,
+        "exit_ts": 1797682020000,
+        "entry_time": "2026-12-19T11:47:00+00:00",
+        "exit_time": "2026-12-19T12:07:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.31947431302269524,
+        "pnl_usdt": -0.002744113867986897,
+        "balance_after": 0.8562025231944851,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 21.369947563227832,
+        "rsi_at_entry": 28.10119405174622,
+        "paper": true
       }
     ]
   },
   "LINKUSDT": {
-    "balance_usdt": 0.6916663677238163,
+    "balance_usdt": 0.686138159987668,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687240000,
     "position": null,
     "trades": [
       {
@@ -122684,13 +122882,67 @@
         "adx_at_entry": 14.359798735087022,
         "rsi_at_entry": 32.083359155744006,
         "paper": true
+      },
+      {
+        "symbol": "LINKUSDT",
+        "side": "LONG",
+        "entry_price": 7.989,
+        "exit_price": 8.005,
+        "entry_ts": 1797678720000,
+        "exit_ts": 1797679080000,
+        "entry_time": "2026-12-19T11:12:00+00:00",
+        "exit_time": "2026-12-19T11:18:00+00:00",
+        "bars_held": 6,
+        "pnl_pct": 0.0002753786456490548,
+        "pnl_usdt": 1.9047014757633818e-06,
+        "balance_after": 0.691668272425292,
+        "exit_reason": "\u0446\u0435\u043b\u044c",
+        "adx_at_entry": 20.452617713168255,
+        "rsi_at_entry": 30.32210406941158,
+        "paper": true
+      },
+      {
+        "symbol": "LINKUSDT",
+        "side": "LONG",
+        "entry_price": 7.989,
+        "exit_price": 7.97,
+        "entry_ts": 1797680460000,
+        "exit_ts": 1797681660000,
+        "entry_time": "2026-12-19T11:41:00+00:00",
+        "exit_time": "2026-12-19T12:01:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.4378270121416964,
+        "pnl_usdt": -0.00302831053109176,
+        "balance_after": 0.6886399618942003,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 21.59119867766733,
+        "rsi_at_entry": 31.034451818325735,
+        "paper": true
+      },
+      {
+        "symbol": "LINKUSDT",
+        "side": "LONG",
+        "entry_price": 7.961,
+        "exit_price": 7.948,
+        "entry_ts": 1797682920000,
+        "exit_ts": 1797684120000,
+        "entry_time": "2026-12-19T12:22:00+00:00",
+        "exit_time": "2026-12-19T12:42:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.3632960683331227,
+        "pnl_usdt": -0.002501801906532264,
+        "balance_after": 0.686138159987668,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 24.85210712041255,
+        "rsi_at_entry": 31.623427699591062,
+        "paper": true
       }
     ]
   },
   "ADAUSDT": {
-    "balance_usdt": 0.8747523835876051,
+    "balance_usdt": 0.8641626611637453,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687240000,
     "position": null,
     "trades": [
       {
@@ -135904,13 +136156,49 @@
         "adx_at_entry": 21.648838447785483,
         "rsi_at_entry": 31.793944435779082,
         "paper": true
+      },
+      {
+        "symbol": "ADAUSDT",
+        "side": "LONG",
+        "entry_price": 0.1353,
+        "exit_price": 0.1349,
+        "entry_ts": 1797681600000,
+        "exit_ts": 1797682080000,
+        "entry_time": "2026-12-19T12:00:00+00:00",
+        "exit_time": "2026-12-19T12:08:00+00:00",
+        "bars_held": 8,
+        "pnl_pct": -0.4956393200295724,
+        "pnl_usdt": -0.004335616765956063,
+        "balance_after": 0.870416766821649,
+        "exit_reason": "\u0441\u0442\u043e\u043f",
+        "adx_at_entry": 14.900641287442161,
+        "rsi_at_entry": 34.505838222461065,
+        "paper": true
+      },
+      {
+        "symbol": "ADAUSDT",
+        "side": "LONG",
+        "entry_price": 0.135,
+        "exit_price": 0.1343,
+        "entry_ts": 1797682140000,
+        "exit_ts": 1797683280000,
+        "entry_time": "2026-12-19T12:09:00+00:00",
+        "exit_time": "2026-12-19T12:28:00+00:00",
+        "bars_held": 19,
+        "pnl_pct": -0.718518518518523,
+        "pnl_usdt": -0.006254105657903741,
+        "balance_after": 0.8641626611637453,
+        "exit_reason": "\u0441\u0442\u043e\u043f",
+        "adx_at_entry": 24.758304408647465,
+        "rsi_at_entry": 29.856142451813753,
+        "paper": true
       }
     ]
   },
   "XLMUSDT": {
     "balance_usdt": 0.7677377537730143,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687240000,
     "position": null,
     "trades": [
       {
@@ -148786,9 +149074,9 @@
     ]
   },
   "BCHUSDT": {
-    "balance_usdt": 1.2622251862486373,
+    "balance_usdt": 1.258044631346782,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687240000,
     "position": null,
     "trades": [
       {
@@ -160220,13 +160508,67 @@
         "adx_at_entry": 22.428072266161234,
         "rsi_at_entry": 24.547255612555375,
         "paper": true
+      },
+      {
+        "symbol": "BCHUSDT",
+        "side": "LONG",
+        "entry_price": 185.8,
+        "exit_price": 186.0,
+        "entry_ts": 1797677280000,
+        "exit_ts": 1797678480000,
+        "entry_time": "2026-12-19T10:48:00+00:00",
+        "exit_time": "2026-12-19T11:08:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.09235737351992002,
+        "pnl_usdt": -0.0011657580299262449,
+        "balance_after": 1.261059428218711,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 23.454911689567492,
+        "rsi_at_entry": 23.620713202420745,
+        "paper": true
+      },
+      {
+        "symbol": "BCHUSDT",
+        "side": "LONG",
+        "entry_price": 185.7,
+        "exit_price": 186.3,
+        "entry_ts": 1797678660000,
+        "exit_ts": 1797679860000,
+        "entry_time": "2026-12-19T11:11:00+00:00",
+        "exit_time": "2026-12-19T11:31:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": 0.12310177705978609,
+        "pnl_usdt": 0.0015523865659172742,
+        "balance_after": 1.2626118147846284,
+        "exit_reason": "\u0446\u0435\u043b\u044c",
+        "adx_at_entry": 18.451518046832707,
+        "rsi_at_entry": 28.601166411532276,
+        "paper": true
+      },
+      {
+        "symbol": "BCHUSDT",
+        "side": "LONG",
+        "entry_price": 185.5,
+        "exit_price": 185.2,
+        "entry_ts": 1797681540000,
+        "exit_ts": 1797681720000,
+        "entry_time": "2026-12-19T11:59:00+00:00",
+        "exit_time": "2026-12-19T12:02:00+00:00",
+        "bars_held": 3,
+        "pnl_pct": -0.36172506738545085,
+        "pnl_usdt": -0.004567183437846456,
+        "balance_after": 1.258044631346782,
+        "exit_reason": "\u0441\u0442\u043e\u043f",
+        "adx_at_entry": 21.176973854454296,
+        "rsi_at_entry": 20.96445260673653,
+        "paper": true
       }
     ]
   },
   "UNIUSDT": {
     "balance_usdt": 0.8755788164230299,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687240000,
     "position": null,
     "trades": [
       {
@@ -173192,9 +173534,9 @@
     ]
   },
   "LTCUSDT": {
-    "balance_usdt": 0.6513484906429112,
+    "balance_usdt": 0.646500011488898,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687240000,
     "position": null,
     "trades": [
       {
@@ -186210,13 +186552,49 @@
         "adx_at_entry": 23.724270515864937,
         "rsi_at_entry": 32.95144006192382,
         "paper": true
+      },
+      {
+        "symbol": "LTCUSDT",
+        "side": "LONG",
+        "entry_price": 43.48,
+        "exit_price": 43.36,
+        "entry_ts": 1797677220000,
+        "exit_ts": 1797678420000,
+        "entry_time": "2026-12-19T10:47:00+00:00",
+        "exit_time": "2026-12-19T11:07:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.47598896044157646,
+        "pnl_usdt": -0.0031003469094630365,
+        "balance_after": 0.6482481437334482,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 19.585713692563793,
+        "rsi_at_entry": 34.767387816970285,
+        "paper": true
+      },
+      {
+        "symbol": "LTCUSDT",
+        "side": "LONG",
+        "entry_price": 43.06,
+        "exit_price": 43.03,
+        "entry_ts": 1797681600000,
+        "exit_ts": 1797682800000,
+        "entry_time": "2026-12-19T12:00:00+00:00",
+        "exit_time": "2026-12-19T12:20:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.2696702275894128,
+        "pnl_usdt": -0.0017481322445501712,
+        "balance_after": 0.646500011488898,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 18.507677954501194,
+        "rsi_at_entry": 25.319698990753807,
+        "paper": true
       }
     ]
   },
   "HBARUSDT": {
-    "balance_usdt": 0.9642524198099676,
+    "balance_usdt": 0.9609339300159263,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687240000,
     "position": null,
     "trades": [
       {
@@ -197486,14 +197864,41 @@
         "adx_at_entry": 22.33245019390848,
         "rsi_at_entry": 29.305272388064267,
         "paper": true
+      },
+      {
+        "symbol": "HBARUSDT",
+        "side": "LONG",
+        "entry_price": 0.04856,
+        "exit_price": 0.04849,
+        "entry_ts": 1797681660000,
+        "exit_ts": 1797682860000,
+        "entry_time": "2026-12-19T12:01:00+00:00",
+        "exit_time": "2026-12-19T12:21:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.34415156507413636,
+        "pnl_usdt": -0.003318489794041257,
+        "balance_after": 0.9609339300159263,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 19.864708931342836,
+        "rsi_at_entry": 12.940685994830758,
+        "paper": true
       }
     ]
   },
   "AVAXUSDT": {
-    "balance_usdt": 0.6864251366554901,
+    "balance_usdt": 0.6867207966803207,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
-    "position": null,
+    "last_processed_ts": 1797687240000,
+    "position": {
+      "side": "LONG",
+      "entry_price": 6.141,
+      "entry_ts": 1797687060000,
+      "target": 6.15255,
+      "stop": 6.123773276573882,
+      "bars_held": 3,
+      "adx_at_entry": 23.2192625662372,
+      "rsi_at_entry": 30.347819018954524
+    },
     "trades": [
       {
         "symbol": "AVAXUSDT",
@@ -210670,14 +211075,41 @@
         "adx_at_entry": 21.178424899272688,
         "rsi_at_entry": 29.2223969498654,
         "paper": true
+      },
+      {
+        "symbol": "AVAXUSDT",
+        "side": "LONG",
+        "entry_price": 6.171,
+        "exit_price": 6.186,
+        "entry_ts": 1797677340000,
+        "exit_ts": 1797678060000,
+        "entry_time": "2026-12-19T10:49:00+00:00",
+        "exit_time": "2026-12-19T11:01:00+00:00",
+        "bars_held": 12,
+        "pnl_pct": 0.043072435585799346,
+        "pnl_usdt": 0.00029566002483061293,
+        "balance_after": 0.6867207966803207,
+        "exit_reason": "\u0446\u0435\u043b\u044c",
+        "adx_at_entry": 17.739910096402166,
+        "rsi_at_entry": 28.363756239745314,
+        "paper": true
       }
     ]
   },
   "SUIUSDT": {
-    "balance_usdt": 0.6657073724437857,
+    "balance_usdt": 0.6637285923448198,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
-    "position": null,
+    "last_processed_ts": 1797687240000,
+    "position": {
+      "side": "LONG",
+      "entry_price": 0.6133,
+      "entry_ts": 1797687060000,
+      "target": 0.615465,
+      "stop": 0.6100276308276724,
+      "bars_held": 3,
+      "adx_at_entry": 21.43921922946669,
+      "rsi_at_entry": 29.713928746485564
+    },
     "trades": [
       {
         "symbol": "SUIUSDT",
@@ -223998,13 +224430,31 @@
         "adx_at_entry": 15.780522828838302,
         "rsi_at_entry": 32.623594371953985,
         "paper": true
+      },
+      {
+        "symbol": "SUIUSDT",
+        "side": "LONG",
+        "entry_price": 0.617,
+        "exit_price": 0.6164,
+        "entry_ts": 1797681360000,
+        "exit_ts": 1797682560000,
+        "entry_time": "2026-12-19T11:56:00+00:00",
+        "exit_time": "2026-12-19T12:16:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.2972447325769927,
+        "pnl_usdt": -0.0019787800989659043,
+        "balance_after": 0.6637285923448198,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 13.681962165934253,
+        "rsi_at_entry": 34.86576513054132,
+        "paper": true
       }
     ]
   },
   "SHIBUSDT": {
-    "balance_usdt": 0.8868323286484763,
+    "balance_usdt": 0.882490557645451,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687240000,
     "position": null,
     "trades": [
       {
@@ -234878,13 +235328,49 @@
         "adx_at_entry": 23.998011715650623,
         "rsi_at_entry": 31.618073559829682,
         "paper": true
+      },
+      {
+        "symbol": "SHIBUSDT",
+        "side": "LONG",
+        "entry_price": 3.328e-06,
+        "exit_price": 3.326e-06,
+        "entry_ts": 1797677580000,
+        "exit_ts": 1797678780000,
+        "entry_time": "2026-12-19T10:53:00+00:00",
+        "exit_time": "2026-12-19T11:13:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.26009615384615836,
+        "pnl_usdt": -0.0023066167778790225,
+        "balance_after": 0.8845257118705973,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 14.278882621237628,
+        "rsi_at_entry": 26.507561504192083,
+        "paper": true
+      },
+      {
+        "symbol": "SHIBUSDT",
+        "side": "LONG",
+        "entry_price": 3.324e-06,
+        "exit_price": 3.323e-06,
+        "entry_ts": 1797681420000,
+        "exit_ts": 1797682620000,
+        "entry_time": "2026-12-19T11:57:00+00:00",
+        "exit_time": "2026-12-19T12:17:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.23008423586039867,
+        "pnl_usdt": -0.0020351542251462185,
+        "balance_after": 0.882490557645451,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 24.037700427140724,
+        "rsi_at_entry": 19.729490925440004,
+        "paper": true
       }
     ]
   },
   "NEARUSDT": {
-    "balance_usdt": 0.6229400463537763,
+    "balance_usdt": 0.6185781676965647,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687240000,
     "position": null,
     "trades": [
       {
@@ -248458,13 +248944,31 @@
         "adx_at_entry": 20.8718056502775,
         "rsi_at_entry": 33.80219498447333,
         "paper": true
+      },
+      {
+        "symbol": "NEARUSDT",
+        "side": "LONG",
+        "entry_price": 2.399,
+        "exit_price": 2.387,
+        "entry_ts": 1797686160000,
+        "exit_ts": 1797687000000,
+        "entry_time": "2026-12-19T13:16:00+00:00",
+        "exit_time": "2026-12-19T13:30:00+00:00",
+        "bars_held": 14,
+        "pnl_pct": -0.7002084201750733,
+        "pnl_usdt": -0.004361878657211604,
+        "balance_after": 0.6185781676965647,
+        "exit_reason": "\u0441\u0442\u043e\u043f",
+        "adx_at_entry": 15.571439309826312,
+        "rsi_at_entry": 34.277964274465575,
+        "paper": true
       }
     ]
   },
   "TAOUSDT": {
-    "balance_usdt": 0.7456287450392032,
+    "balance_usdt": 0.7430772133006684,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687240000,
     "position": null,
     "trades": [
       {
@@ -261066,13 +261570,49 @@
         "adx_at_entry": 22.323964551725062,
         "rsi_at_entry": 32.02686308454183,
         "paper": true
+      },
+      {
+        "symbol": "TAOUSDT",
+        "side": "LONG",
+        "entry_price": 178.2,
+        "exit_price": 179.2,
+        "entry_ts": 1797678420000,
+        "exit_ts": 1797678840000,
+        "entry_time": "2026-12-19T11:07:00+00:00",
+        "exit_time": "2026-12-19T11:14:00+00:00",
+        "bars_held": 7,
+        "pnl_pct": 0.3611672278338945,
+        "pnl_usdt": 0.002692966668390806,
+        "balance_after": 0.748321711707594,
+        "exit_reason": "\u0446\u0435\u043b\u044c",
+        "adx_at_entry": 13.217343760269985,
+        "rsi_at_entry": 34.27536048266549,
+        "paper": true
+      },
+      {
+        "symbol": "TAOUSDT",
+        "side": "LONG",
+        "entry_price": 179.7,
+        "exit_price": 178.8,
+        "entry_ts": 1797681960000,
+        "exit_ts": 1797683160000,
+        "entry_time": "2026-12-19T12:06:00+00:00",
+        "exit_time": "2026-12-19T12:26:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.700834724540889,
+        "pnl_usdt": -0.005244498406925535,
+        "balance_after": 0.7430772133006684,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 21.1392945701416,
+        "rsi_at_entry": 31.804481125944335,
+        "paper": true
       }
     ]
   },
   "ASTERUSDT": {
-    "balance_usdt": 0.983390194170536,
+    "balance_usdt": 0.9802238648749364,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687240000,
     "position": null,
     "trades": [
       {
@@ -272648,14 +273188,41 @@
         "adx_at_entry": 20.940890931427955,
         "rsi_at_entry": 27.80968565598556,
         "paper": true
+      },
+      {
+        "symbol": "ASTERUSDT",
+        "side": "LONG",
+        "entry_price": 0.4099,
+        "exit_price": 0.4094,
+        "entry_ts": 1797680820000,
+        "exit_ts": 1797682020000,
+        "entry_time": "2026-12-19T11:47:00+00:00",
+        "exit_time": "2026-12-19T12:07:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.32198097096852907,
+        "pnl_usdt": -0.003166329295599568,
+        "balance_after": 0.9802238648749364,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 23.295412179232603,
+        "rsi_at_entry": 31.743414181335197,
+        "paper": true
       }
     ]
   },
   "AAVEUSDT": {
-    "balance_usdt": 0.8075764948893238,
+    "balance_usdt": 0.8072183355099363,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
-    "position": null,
+    "last_processed_ts": 1797687240000,
+    "position": {
+      "side": "LONG",
+      "entry_price": 95.99,
+      "entry_ts": 1797687060000,
+      "target": 96.08799999999998,
+      "stop": 95.83170912850072,
+      "bars_held": 3,
+      "adx_at_entry": 17.81970809944355,
+      "rsi_at_entry": 33.36887369341284
+    },
     "trades": [
       {
         "symbol": "AAVEUSDT",
@@ -286246,13 +286813,31 @@
         "adx_at_entry": null,
         "rsi_at_entry": 29.78318072214961,
         "paper": true
+      },
+      {
+        "symbol": "AAVEUSDT",
+        "side": "LONG",
+        "entry_price": 96.37,
+        "exit_price": 96.52,
+        "entry_ts": 1797677400000,
+        "exit_ts": 1797677520000,
+        "entry_time": "2026-12-19T10:50:00+00:00",
+        "exit_time": "2026-12-19T10:52:00+00:00",
+        "bars_held": 2,
+        "pnl_pct": -0.0443499014216131,
+        "pnl_usdt": -0.00035815937938754594,
+        "balance_after": 0.8072183355099363,
+        "exit_reason": "\u0446\u0435\u043b\u044c",
+        "adx_at_entry": 16.255750614322473,
+        "rsi_at_entry": 31.980942008151956,
+        "paper": true
       }
     ]
   },
   "PAXGUSDT": {
     "balance_usdt": 0.9164736071769033,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687240000,
     "position": null,
     "trades": [
       {
@@ -296248,10 +296833,19 @@
     ]
   },
   "ONDOUSDT": {
-    "balance_usdt": 0.7832835933075437,
+    "balance_usdt": 0.775592726752773,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
-    "position": null,
+    "last_processed_ts": 1797687300000,
+    "position": {
+      "side": "LONG",
+      "entry_price": 0.2216,
+      "entry_ts": 1797687060000,
+      "target": 0.22215499999999996,
+      "stop": 0.22068370310488353,
+      "bars_held": 4,
+      "adx_at_entry": 19.51486956757655,
+      "rsi_at_entry": 30.65183638294451
+    },
     "trades": [
       {
         "symbol": "ONDOUSDT",
@@ -309320,13 +309914,49 @@
         "adx_at_entry": 15.436999641592438,
         "rsi_at_entry": 27.36516102965456,
         "paper": true
+      },
+      {
+        "symbol": "ONDOUSDT",
+        "side": "LONG",
+        "entry_price": 0.2229,
+        "exit_price": 0.2227,
+        "entry_ts": 1797677220000,
+        "exit_ts": 1797678420000,
+        "entry_time": "2026-12-19T10:47:00+00:00",
+        "exit_time": "2026-12-19T11:07:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.2897263346792185,
+        "pnl_usdt": -0.0022693788450336427,
+        "balance_after": 0.7810142144625101,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 24.24953694817504,
+        "rsi_at_entry": 31.75870759405319,
+        "paper": true
+      },
+      {
+        "symbol": "ONDOUSDT",
+        "side": "LONG",
+        "entry_price": 0.2226,
+        "exit_price": 0.2215,
+        "entry_ts": 1797681120000,
+        "exit_ts": 1797682080000,
+        "entry_time": "2026-12-19T11:52:00+00:00",
+        "exit_time": "2026-12-19T12:08:00+00:00",
+        "bars_held": 16,
+        "pnl_pct": -0.6941599281221877,
+        "pnl_usdt": -0.0054214877097370495,
+        "balance_after": 0.775592726752773,
+        "exit_reason": "\u0441\u0442\u043e\u043f",
+        "adx_at_entry": 13.000627919861655,
+        "rsi_at_entry": 34.01833994507942,
+        "paper": true
       }
     ]
   },
   "PUMPUSDT": {
     "balance_usdt": 0.8241036585780787,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -322544,9 +323174,9 @@
     ]
   },
   "WLFIUSDT": {
-    "balance_usdt": 1.2097026731012641,
+    "balance_usdt": 1.2015109588308084,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -332682,13 +333312,49 @@
         "adx_at_entry": null,
         "rsi_at_entry": 0.0,
         "paper": true
+      },
+      {
+        "symbol": "WLFIUSDT",
+        "side": "LONG",
+        "entry_price": 0.00704,
+        "exit_price": 0.00708,
+        "entry_ts": 1797676980000,
+        "exit_ts": 1797678180000,
+        "entry_time": "2026-12-19T10:43:00+00:00",
+        "exit_time": "2026-12-19T11:03:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": 0.36818181818181966,
+        "pnl_usdt": 0.0044539052964183146,
+        "balance_after": 1.2141565783976824,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": null,
+        "rsi_at_entry": 25.758324643975854,
+        "paper": true
+      },
+      {
+        "symbol": "WLFIUSDT",
+        "side": "LONG",
+        "entry_price": 0.00713,
+        "exit_price": 0.00707,
+        "entry_ts": 1797685740000,
+        "exit_ts": 1797686040000,
+        "entry_time": "2026-12-19T13:09:00+00:00",
+        "exit_time": "2026-12-19T13:14:00+00:00",
+        "bars_held": 5,
+        "pnl_pct": -1.041514726507716,
+        "pnl_usdt": -0.012645619566874045,
+        "balance_after": 1.2015109588308084,
+        "exit_reason": "\u0441\u0442\u043e\u043f",
+        "adx_at_entry": 23.69394979106979,
+        "rsi_at_entry": 31.170070046058598,
+        "paper": true
       }
     ]
   },
   "MORPHOUSDT": {
-    "balance_usdt": 0.9858102578095295,
+    "balance_usdt": 0.9808719574598226,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -342410,13 +343076,31 @@
         "adx_at_entry": 23.974983951807655,
         "rsi_at_entry": 29.510656489468985,
         "paper": true
+      },
+      {
+        "symbol": "MORPHOUSDT",
+        "side": "LONG",
+        "entry_price": 1.6947,
+        "exit_price": 1.6896,
+        "entry_ts": 1797680940000,
+        "exit_ts": 1797682140000,
+        "entry_time": "2026-12-19T11:49:00+00:00",
+        "exit_time": "2026-12-19T12:09:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.5009382191538387,
+        "pnl_usdt": -0.004938300349706881,
+        "balance_after": 0.9808719574598226,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 24.98563710230614,
+        "rsi_at_entry": 34.462231195202264,
+        "paper": true
       }
     ]
   },
   "ENAUSDT": {
-    "balance_usdt": 0.8794469784363177,
+    "balance_usdt": 0.8794763052570708,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -355126,13 +355810,31 @@
         "adx_at_entry": 12.345801401661683,
         "rsi_at_entry": 33.603928785884605,
         "paper": true
+      },
+      {
+        "symbol": "ENAUSDT",
+        "side": "LONG",
+        "entry_price": 0.12295,
+        "exit_price": 0.1232,
+        "entry_ts": 1797679320000,
+        "exit_ts": 1797679620000,
+        "entry_time": "2026-12-19T11:22:00+00:00",
+        "exit_time": "2026-12-19T11:27:00+00:00",
+        "bars_held": 5,
+        "pnl_pct": 0.0033346888979261247,
+        "pnl_usdt": 2.9326820753072802e-05,
+        "balance_after": 0.8794763052570708,
+        "exit_reason": "\u0446\u0435\u043b\u044c",
+        "adx_at_entry": 18.75668661828522,
+        "rsi_at_entry": 32.36300887378148,
+        "paper": true
       }
     ]
   },
   "DOTUSDT": {
     "balance_usdt": 0.8092660965093907,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -367198,19 +367900,10 @@
     ]
   },
   "ICPUSDT": {
-    "balance_usdt": 1.0373937750451032,
+    "balance_usdt": 1.0414453286862242,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
-    "position": {
-      "side": "LONG",
-      "entry_price": 1.524,
-      "entry_ts": 1797665100000,
-      "target": 1.5297,
-      "stop": 1.5145258245741382,
-      "bars_held": 17,
-      "adx_at_entry": 19.407076750067244,
-      "rsi_at_entry": 31.140475196523923
-    },
+    "last_processed_ts": 1797687300000,
+    "position": null,
     "trades": [
       {
         "symbol": "ICPUSDT",
@@ -377813,14 +378506,41 @@
         "adx_at_entry": 16.573801095446814,
         "rsi_at_entry": 30.223242652306283,
         "paper": true
+      },
+      {
+        "symbol": "ICPUSDT",
+        "side": "LONG",
+        "entry_price": 1.524,
+        "exit_price": 1.533,
+        "entry_ts": 1797665100000,
+        "exit_ts": 1797675420000,
+        "entry_time": "2026-12-19T07:25:00+00:00",
+        "exit_time": "2026-12-19T10:17:00+00:00",
+        "bars_held": 18,
+        "pnl_pct": 0.39055118110235537,
+        "pnl_usdt": 0.004051553641120975,
+        "balance_after": 1.0414453286862242,
+        "exit_reason": "\u0446\u0435\u043b\u044c",
+        "adx_at_entry": 19.407076750067244,
+        "rsi_at_entry": 31.140475196523923,
+        "paper": true
       }
     ]
   },
   "WLDUSDT": {
-    "balance_usdt": 0.9731137196646454,
+    "balance_usdt": 0.9763868402032898,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
-    "position": null,
+    "last_processed_ts": 1797687300000,
+    "position": {
+      "side": "LONG",
+      "entry_price": 0.2567,
+      "entry_ts": 1797687060000,
+      "target": 0.25810999999999995,
+      "stop": 0.25444115073544066,
+      "bars_held": 4,
+      "adx_at_entry": 18.10396273108513,
+      "rsi_at_entry": 31.808571341762786
+    },
     "trades": [
       {
         "symbol": "WLDUSDT",
@@ -390259,14 +390979,77 @@
         "adx_at_entry": 19.142830448313987,
         "rsi_at_entry": 27.044078354865746,
         "paper": true
+      },
+      {
+        "symbol": "WLDUSDT",
+        "side": "LONG",
+        "entry_price": 0.2578,
+        "exit_price": 0.2557,
+        "entry_ts": 1797676980000,
+        "exit_ts": 1797677400000,
+        "entry_time": "2026-12-19T10:43:00+00:00",
+        "exit_time": "2026-12-19T10:50:00+00:00",
+        "bars_held": 7,
+        "pnl_pct": -1.0145849495733092,
+        "pnl_usdt": -0.009873065341950427,
+        "balance_after": 0.963240654322695,
+        "exit_reason": "\u0441\u0442\u043e\u043f",
+        "adx_at_entry": null,
+        "rsi_at_entry": 34.25438390068143,
+        "paper": true
+      },
+      {
+        "symbol": "WLDUSDT",
+        "side": "LONG",
+        "entry_price": 0.2556,
+        "exit_price": 0.2577,
+        "entry_ts": 1797681120000,
+        "exit_ts": 1797681660000,
+        "entry_time": "2026-12-19T11:52:00+00:00",
+        "exit_time": "2026-12-19T12:01:00+00:00",
+        "bars_held": 9,
+        "pnl_pct": 0.6215962441314518,
+        "pnl_usdt": 0.0059874677292171,
+        "balance_after": 0.9692281220519121,
+        "exit_reason": "\u0446\u0435\u043b\u044c",
+        "adx_at_entry": 12.03870848242058,
+        "rsi_at_entry": 33.43380923435767,
+        "paper": true
+      },
+      {
+        "symbol": "WLDUSDT",
+        "side": "LONG",
+        "entry_price": 0.2557,
+        "exit_price": 0.2581,
+        "entry_ts": 1797683580000,
+        "exit_ts": 1797684480000,
+        "entry_time": "2026-12-19T12:33:00+00:00",
+        "exit_time": "2026-12-19T12:48:00+00:00",
+        "bars_held": 15,
+        "pnl_pct": 0.7385999217833452,
+        "pnl_usdt": 0.0071587181513776965,
+        "balance_after": 0.9763868402032898,
+        "exit_reason": "\u0446\u0435\u043b\u044c",
+        "adx_at_entry": 23.417200166901825,
+        "rsi_at_entry": 34.53267380496354,
+        "paper": true
       }
     ]
   },
   "SKYUSDT": {
-    "balance_usdt": 1.6841399506233323,
+    "balance_usdt": 1.6861962142607048,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
-    "position": null,
+    "last_processed_ts": 1797687300000,
+    "position": {
+      "side": "LONG",
+      "entry_price": 0.04817,
+      "entry_ts": 1797686880000,
+      "target": 0.0484575,
+      "stop": 0.04774973817684685,
+      "bars_held": 7,
+      "adx_at_entry": 16.265290212799854,
+      "rsi_at_entry": 32.15148826402617
+    },
     "trades": [
       {
         "symbol": "SKYUSDT",
@@ -398151,14 +398934,41 @@
         "adx_at_entry": 24.266346995391594,
         "rsi_at_entry": 32.29904479665353,
         "paper": true
+      },
+      {
+        "symbol": "SKYUSDT",
+        "side": "LONG",
+        "entry_price": 0.04657,
+        "exit_price": 0.04672,
+        "entry_ts": 1797677040000,
+        "exit_ts": 1797677280000,
+        "entry_time": "2026-12-19T10:44:00+00:00",
+        "exit_time": "2026-12-19T10:48:00+00:00",
+        "bars_held": 4,
+        "pnl_pct": 0.12209576980888415,
+        "pnl_usdt": 0.0020562636373724352,
+        "balance_after": 1.6861962142607048,
+        "exit_reason": "\u0446\u0435\u043b\u044c",
+        "adx_at_entry": null,
+        "rsi_at_entry": 30.61345800164878,
+        "paper": true
       }
     ]
   },
   "PEPEUSDT": {
-    "balance_usdt": 1.0689066918814771,
+    "balance_usdt": 1.0659984027467184,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
-    "position": null,
+    "last_processed_ts": 1797687300000,
+    "position": {
+      "side": "LONG",
+      "entry_price": 4.184e-06,
+      "entry_ts": 1797687060000,
+      "target": 4.2027e-06,
+      "stop": 4.1601974791251e-06,
+      "bars_held": 4,
+      "adx_at_entry": 19.804156884645376,
+      "rsi_at_entry": 33.06431219059404
+    },
     "trades": [
       {
         "symbol": "PEPEUSDT",
@@ -410525,14 +411335,41 @@
         "adx_at_entry": 14.961162453722379,
         "rsi_at_entry": 32.5255262260968,
         "paper": true
+      },
+      {
+        "symbol": "PEPEUSDT",
+        "side": "LONG",
+        "entry_price": 4.162e-06,
+        "exit_price": 4.159e-06,
+        "entry_ts": 1797683040000,
+        "exit_ts": 1797684240000,
+        "entry_time": "2026-12-19T12:24:00+00:00",
+        "exit_time": "2026-12-19T12:44:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.27208073041806347,
+        "pnl_usdt": -0.0029082891347587125,
+        "balance_after": 1.0659984027467184,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 18.09227992625918,
+        "rsi_at_entry": 28.765893954286113,
+        "paper": true
       }
     ]
   },
   "ETCUSDT": {
-    "balance_usdt": 1.2103655561869746,
+    "balance_usdt": 1.2007358265571209,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
-    "position": null,
+    "last_processed_ts": 1797687300000,
+    "position": {
+      "side": "LONG",
+      "entry_price": 5.025,
+      "entry_ts": 1797686220000,
+      "target": 5.036300000000001,
+      "stop": 5.009451366619539,
+      "bars_held": 18,
+      "adx_at_entry": 21.35095105421249,
+      "rsi_at_entry": 34.706573645872254
+    },
     "trades": [
       {
         "symbol": "ETCUSDT",
@@ -418957,23 +419794,68 @@
         "adx_at_entry": 17.497551217583002,
         "rsi_at_entry": 29.69718442952974,
         "paper": true
+      },
+      {
+        "symbol": "ETCUSDT",
+        "side": "LONG",
+        "entry_price": 5.071,
+        "exit_price": 5.036,
+        "entry_ts": 1797677220000,
+        "exit_ts": 1797677280000,
+        "entry_time": "2026-12-19T10:47:00+00:00",
+        "exit_time": "2026-12-19T10:48:00+00:00",
+        "bars_held": 1,
+        "pnl_pct": -0.8901991717609967,
+        "pnl_usdt": -0.010774664156456781,
+        "balance_after": 1.1995908920305178,
+        "exit_reason": "\u0441\u0442\u043e\u043f",
+        "adx_at_entry": 5.539487785673344,
+        "rsi_at_entry": 11.223585500286603,
+        "paper": true
+      },
+      {
+        "symbol": "ETCUSDT",
+        "side": "LONG",
+        "entry_price": 5.041,
+        "exit_price": 5.064,
+        "entry_ts": 1797677340000,
+        "exit_ts": 1797678540000,
+        "entry_time": "2026-12-19T10:49:00+00:00",
+        "exit_time": "2026-12-19T11:09:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": 0.2562586788335586,
+        "pnl_usdt": 0.003074055771325135,
+        "balance_after": 1.202664947801843,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 17.333778249860657,
+        "rsi_at_entry": 12.573115710724622,
+        "paper": true
+      },
+      {
+        "symbol": "ETCUSDT",
+        "side": "LONG",
+        "entry_price": 5.051,
+        "exit_price": 5.053,
+        "entry_ts": 1797678960000,
+        "exit_ts": 1797680160000,
+        "entry_time": "2026-12-19T11:16:00+00:00",
+        "exit_time": "2026-12-19T11:36:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.16040388041972325,
+        "pnl_usdt": -0.0019291212447221096,
+        "balance_after": 1.2007358265571209,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 17.71167683986588,
+        "rsi_at_entry": 25.490489060216376,
+        "paper": true
       }
     ]
   },
   "ARBUSDT": {
-    "balance_usdt": 0.9748542144965838,
+    "balance_usdt": 0.968931833021859,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
-    "position": {
-      "side": "LONG",
-      "entry_price": 0.1116,
-      "entry_ts": 1797665040000,
-      "target": 0.11202750000000002,
-      "stop": 0.11098800326798258,
-      "bars_held": 18,
-      "adx_at_entry": 20.32835676921051,
-      "rsi_at_entry": 30.41880920494198
-    },
+    "last_processed_ts": 1797687300000,
+    "position": null,
     "trades": [
       {
         "symbol": "ARBUSDT",
@@ -430980,13 +431862,67 @@
         "adx_at_entry": 12.458406106782906,
         "rsi_at_entry": 33.748227708856746,
         "paper": true
+      },
+      {
+        "symbol": "ARBUSDT",
+        "side": "LONG",
+        "entry_price": 0.1116,
+        "exit_price": 0.1115,
+        "entry_ts": 1797665040000,
+        "exit_ts": 1797675480000,
+        "entry_time": "2026-12-19T07:24:00+00:00",
+        "exit_time": "2026-12-19T10:18:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.28960573476702767,
+        "pnl_usdt": -0.002823233710800177,
+        "balance_after": 0.9720309807857836,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 20.32835676921051,
+        "rsi_at_entry": 30.41880920494198,
+        "paper": true
+      },
+      {
+        "symbol": "ARBUSDT",
+        "side": "LONG",
+        "entry_price": 0.11151,
+        "exit_price": 0.11152,
+        "entry_ts": 1797677220000,
+        "exit_ts": 1797678420000,
+        "entry_time": "2026-12-19T10:47:00+00:00",
+        "exit_time": "2026-12-19T11:07:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.19103219442202843,
+        "pnl_usdt": -0.0018568921130570626,
+        "balance_after": 0.9701740886727266,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 14.412130454653356,
+        "rsi_at_entry": 34.56918087592865,
+        "paper": true
+      },
+      {
+        "symbol": "ARBUSDT",
+        "side": "LONG",
+        "entry_price": 0.11118,
+        "exit_price": 0.11126,
+        "entry_ts": 1797678780000,
+        "exit_ts": 1797679980000,
+        "entry_time": "2026-12-19T11:13:00+00:00",
+        "exit_time": "2026-12-19T11:33:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.12804461234035192,
+        "pnl_usdt": -0.001242255650867552,
+        "balance_after": 0.968931833021859,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 23.45255788881558,
+        "rsi_at_entry": 26.486340620564064,
+        "paper": true
       }
     ]
   },
   "POLUSDT": {
-    "balance_usdt": 1.0340960416420495,
+    "balance_usdt": 1.0304867228201036,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -441212,23 +442148,32 @@
         "adx_at_entry": 20.02671121165644,
         "rsi_at_entry": 14.489623731340359,
         "paper": true
+      },
+      {
+        "symbol": "POLUSDT",
+        "side": "LONG",
+        "entry_price": 0.06039,
+        "exit_price": 0.0603,
+        "entry_ts": 1797686760000,
+        "exit_ts": 1797687180000,
+        "entry_time": "2026-12-19T13:26:00+00:00",
+        "exit_time": "2026-12-19T13:33:00+00:00",
+        "bars_held": 7,
+        "pnl_pct": -0.3490312965722798,
+        "pnl_usdt": -0.0036093188219459282,
+        "balance_after": 1.0304867228201036,
+        "exit_reason": "\u0441\u0442\u043e\u043f",
+        "adx_at_entry": 20.192375715269097,
+        "rsi_at_entry": 31.905924838448925,
+        "paper": true
       }
     ]
   },
   "QNTUSDT": {
-    "balance_usdt": 1.2133962465249328,
+    "balance_usdt": 1.2109168208763763,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
-    "position": {
-      "side": "LONG",
-      "entry_price": 123.2,
-      "entry_ts": 1797665100000,
-      "target": 123.6635,
-      "stop": 122.32791972846532,
-      "bars_held": 17,
-      "adx_at_entry": 24.49409010845721,
-      "rsi_at_entry": 28.989796258114595
-    },
+    "last_processed_ts": 1797687300000,
+    "position": null,
     "trades": [
       {
         "symbol": "QNTUSDT",
@@ -451921,13 +452866,49 @@
         "adx_at_entry": 16.210226860096697,
         "rsi_at_entry": 24.074675322282914,
         "paper": true
+      },
+      {
+        "symbol": "QNTUSDT",
+        "side": "LONG",
+        "entry_price": 123.2,
+        "exit_price": 123.28,
+        "entry_ts": 1797665100000,
+        "exit_ts": 1797675540000,
+        "entry_time": "2026-12-19T07:25:00+00:00",
+        "exit_time": "2026-12-19T10:19:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.13506493506493647,
+        "pnl_usdt": -0.0016388728524492358,
+        "balance_after": 1.2117573736724836,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 24.49409010845721,
+        "rsi_at_entry": 28.989796258114595,
+        "paper": true
+      },
+      {
+        "symbol": "QNTUSDT",
+        "side": "LONG",
+        "entry_price": 122.48,
+        "exit_price": 122.64,
+        "entry_ts": 1797686220000,
+        "exit_ts": 1797686640000,
+        "entry_time": "2026-12-19T13:17:00+00:00",
+        "exit_time": "2026-12-19T13:24:00+00:00",
+        "bars_held": 7,
+        "pnl_pct": -0.06936642717178595,
+        "pnl_usdt": -0.0008405527961072856,
+        "balance_after": 1.2109168208763763,
+        "exit_reason": "\u0446\u0435\u043b\u044c",
+        "adx_at_entry": 18.06470227720067,
+        "rsi_at_entry": 31.55877741507517,
+        "paper": true
       }
     ]
   },
   "ATOMUSDT": {
-    "balance_usdt": 1.4275551272667744,
+    "balance_usdt": 1.4233184612788978,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -459381,14 +460362,77 @@
         "adx_at_entry": null,
         "rsi_at_entry": 28.99797721042478,
         "paper": true
+      },
+      {
+        "symbol": "ATOMUSDT",
+        "side": "LONG",
+        "entry_price": 0.992,
+        "exit_price": 0.991,
+        "entry_ts": 1797676560000,
+        "exit_ts": 1797677760000,
+        "entry_time": "2026-12-19T10:36:00+00:00",
+        "exit_time": "2026-12-19T10:56:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.3008064516129033,
+        "pnl_usdt": -0.004294177923149123,
+        "balance_after": 1.4232609493436252,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": null,
+        "rsi_at_entry": 0.0,
+        "paper": true
+      },
+      {
+        "symbol": "ATOMUSDT",
+        "side": "LONG",
+        "entry_price": 0.991,
+        "exit_price": 0.993,
+        "entry_ts": 1797684600000,
+        "exit_ts": 1797684840000,
+        "entry_time": "2026-12-19T12:50:00+00:00",
+        "exit_time": "2026-12-19T12:54:00+00:00",
+        "bars_held": 4,
+        "pnl_pct": 0.0018163471241172124,
+        "pnl_usdt": 2.5851359321871215e-05,
+        "balance_after": 1.423286800702947,
+        "exit_reason": "\u0446\u0435\u043b\u044c",
+        "adx_at_entry": 18.04463882004748,
+        "rsi_at_entry": 33.756387165259326,
+        "paper": true
+      },
+      {
+        "symbol": "ATOMUSDT",
+        "side": "LONG",
+        "entry_price": 0.989,
+        "exit_price": 0.991,
+        "entry_ts": 1797685500000,
+        "exit_ts": 1797686700000,
+        "entry_time": "2026-12-19T13:05:00+00:00",
+        "exit_time": "2026-12-19T13:25:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": 0.0022244691607686273,
+        "pnl_usdt": 3.166057595072047e-05,
+        "balance_after": 1.4233184612788978,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 21.7524090882638,
+        "rsi_at_entry": 21.974263313045768,
+        "paper": true
       }
     ]
   },
   "ALGOUSDT": {
     "balance_usdt": 0.944358078272609,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
-    "position": null,
+    "last_processed_ts": 1797687300000,
+    "position": {
+      "side": "LONG",
+      "entry_price": 0.105931,
+      "entry_ts": 1797686400000,
+      "target": 0.10666254999999998,
+      "stop": 0.10485381962513235,
+      "bars_held": 15,
+      "adx_at_entry": 19.86654989763522,
+      "rsi_at_entry": 30.97367733674119
+    },
     "trades": [
       {
         "symbol": "ALGOUSDT",
@@ -469961,7 +471005,7 @@
   "RENDERUSDT": {
     "balance_usdt": 1.1163231729695178,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -480607,7 +481651,7 @@
   "CAKEUSDT": {
     "balance_usdt": 1.0686078267349488,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -489469,9 +490513,9 @@
     ]
   },
   "FILUSDT": {
-    "balance_usdt": 0.8863993613253953,
+    "balance_usdt": 0.8857663817557562,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -500903,13 +501947,31 @@
         "adx_at_entry": 15.922870739256156,
         "rsi_at_entry": 34.538625605265224,
         "paper": true
+      },
+      {
+        "symbol": "FILUSDT",
+        "side": "LONG",
+        "entry_price": 0.4666,
+        "exit_price": 0.4672,
+        "entry_ts": 1797677220000,
+        "exit_ts": 1797678420000,
+        "entry_time": "2026-12-19T10:47:00+00:00",
+        "exit_time": "2026-12-19T11:07:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.07141020145735333,
+        "pnl_usdt": -0.0006329795696391471,
+        "balance_after": 0.8857663817557562,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 19.667853306517657,
+        "rsi_at_entry": 22.9045486521982,
+        "paper": true
       }
     ]
   },
   "TRUMPUSDT": {
-    "balance_usdt": 1.0214472921864841,
+    "balance_usdt": 1.0194043976021112,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -512089,13 +513151,31 @@
         "adx_at_entry": 20.585639517346248,
         "rsi_at_entry": 33.74964694992018,
         "paper": true
+      },
+      {
+        "symbol": "TRUMPUSDT",
+        "side": "LONG",
+        "entry_price": 0.791,
+        "exit_price": 0.791,
+        "entry_ts": 1797679380000,
+        "exit_ts": 1797680580000,
+        "entry_time": "2026-12-19T11:23:00+00:00",
+        "exit_time": "2026-12-19T11:43:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.2,
+        "pnl_usdt": -0.0020428945843729007,
+        "balance_after": 1.0194043976021112,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 21.729786210725248,
+        "rsi_at_entry": 31.86634501914702,
+        "paper": true
       }
     ]
   },
   "VETUSDT": {
-    "balance_usdt": 1.2160224632270158,
+    "balance_usdt": 1.2077669182567,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -520143,13 +521223,49 @@
         "adx_at_entry": 22.176752079229825,
         "rsi_at_entry": 33.73949207213646,
         "paper": true
+      },
+      {
+        "symbol": "VETUSDT",
+        "side": "LONG",
+        "entry_price": 0.004312,
+        "exit_price": 0.004283,
+        "entry_ts": 1797677340000,
+        "exit_ts": 1797677580000,
+        "entry_time": "2026-12-19T10:49:00+00:00",
+        "exit_time": "2026-12-19T10:53:00+00:00",
+        "bars_held": 4,
+        "pnl_pct": -0.872541743970304,
+        "pnl_usdt": -0.010610303607711646,
+        "balance_after": 1.2054121596193041,
+        "exit_reason": "\u0441\u0442\u043e\u043f",
+        "adx_at_entry": 18.37905839121845,
+        "rsi_at_entry": 32.16082512289326,
+        "paper": true
+      },
+      {
+        "symbol": "VETUSDT",
+        "side": "LONG",
+        "entry_price": 0.0043,
+        "exit_price": 0.004317,
+        "entry_ts": 1797683160000,
+        "exit_ts": 1797683280000,
+        "entry_time": "2026-12-19T12:26:00+00:00",
+        "exit_time": "2026-12-19T12:28:00+00:00",
+        "bars_held": 2,
+        "pnl_pct": 0.1953488372092943,
+        "pnl_usdt": 0.0023547586373957596,
+        "balance_after": 1.2077669182567,
+        "exit_reason": "\u0446\u0435\u043b\u044c",
+        "adx_at_entry": 20.63783052129208,
+        "rsi_at_entry": 31.279576889164844,
+        "paper": true
       }
     ]
   },
   "CRVUSDT": {
-    "balance_usdt": 0.9482776538753733,
+    "balance_usdt": 0.9474560619320863,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -529457,13 +530573,67 @@
         "adx_at_entry": 15.605196992375907,
         "rsi_at_entry": 34.07421054366182,
         "paper": true
+      },
+      {
+        "symbol": "CRVUSDT",
+        "side": "LONG",
+        "entry_price": 0.1363,
+        "exit_price": 0.1366,
+        "entry_ts": 1797676980000,
+        "exit_ts": 1797678180000,
+        "entry_time": "2026-12-19T10:43:00+00:00",
+        "exit_time": "2026-12-19T11:03:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": 0.020102714600142818,
+        "pnl_usdt": 0.00019062955037540963,
+        "balance_after": 0.9484682834257487,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": null,
+        "rsi_at_entry": 0.0,
+        "paper": true
+      },
+      {
+        "symbol": "CRVUSDT",
+        "side": "LONG",
+        "entry_price": 0.1358,
+        "exit_price": 0.1366,
+        "entry_ts": 1797683640000,
+        "exit_ts": 1797684360000,
+        "entry_time": "2026-12-19T12:34:00+00:00",
+        "exit_time": "2026-12-19T12:46:00+00:00",
+        "bars_held": 12,
+        "pnl_pct": 0.38910162002945153,
+        "pnl_usdt": 0.0036905054562751394,
+        "balance_after": 0.9521587888820239,
+        "exit_reason": "\u0446\u0435\u043b\u044c",
+        "adx_at_entry": 22.24064469845576,
+        "rsi_at_entry": 22.040238874987054,
+        "paper": true
+      },
+      {
+        "symbol": "CRVUSDT",
+        "side": "LONG",
+        "entry_price": 0.1361,
+        "exit_price": 0.1357,
+        "entry_ts": 1797685800000,
+        "exit_ts": 1797687000000,
+        "entry_time": "2026-12-19T13:10:00+00:00",
+        "exit_time": "2026-12-19T13:30:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.4939015429831091,
+        "pnl_usdt": -0.0047027269499375635,
+        "balance_after": 0.9474560619320863,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 17.08492255543859,
+        "rsi_at_entry": 26.272391724931026,
+        "paper": true
       }
     ]
   },
   "ETHFIUSDT": {
-    "balance_usdt": 0.7680271212143311,
+    "balance_usdt": 0.7662924563897421,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -541381,13 +542551,31 @@
         "adx_at_entry": 13.507344814013747,
         "rsi_at_entry": 30.040734491059084,
         "paper": true
+      },
+      {
+        "symbol": "ETHFIUSDT",
+        "side": "LONG",
+        "entry_price": 0.3867,
+        "exit_price": 0.3866,
+        "entry_ts": 1797676980000,
+        "exit_ts": 1797678180000,
+        "entry_time": "2026-12-19T10:43:00+00:00",
+        "exit_time": "2026-12-19T11:03:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.2258598396689912,
+        "pnl_usdt": -0.0017346648245890606,
+        "balance_after": 0.7662924563897421,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": null,
+        "rsi_at_entry": 28.598488780690317,
+        "paper": true
       }
     ]
   },
   "INJUSDT": {
-    "balance_usdt": 1.0369996861341382,
+    "balance_usdt": 1.0373966947510695,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -553683,13 +554871,31 @@
         "adx_at_entry": 14.105947166517481,
         "rsi_at_entry": 33.10804459446912,
         "paper": true
+      },
+      {
+        "symbol": "INJUSDT",
+        "side": "LONG",
+        "entry_price": 5.036,
+        "exit_price": 5.048,
+        "entry_ts": 1797678780000,
+        "exit_ts": 1797679080000,
+        "entry_time": "2026-12-19T11:13:00+00:00",
+        "exit_time": "2026-12-19T11:18:00+00:00",
+        "bars_held": 5,
+        "pnl_pct": 0.03828435266085098,
+        "pnl_usdt": 0.00039700861693137135,
+        "balance_after": 1.0373966947510695,
+        "exit_reason": "\u0446\u0435\u043b\u044c",
+        "adx_at_entry": 15.0414061523265,
+        "rsi_at_entry": 23.180009550907485,
+        "paper": true
       }
     ]
   },
   "PENGUUSDT": {
-    "balance_usdt": 0.7985772933969002,
+    "balance_usdt": 0.7983827921357449,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -563483,13 +564689,31 @@
         "adx_at_entry": 12.861525931339623,
         "rsi_at_entry": 18.989401802093724,
         "paper": true
+      },
+      {
+        "symbol": "PENGUUSDT",
+        "side": "LONG",
+        "entry_price": 0.003416,
+        "exit_price": 0.003422,
+        "entry_ts": 1797677400000,
+        "exit_ts": 1797678120000,
+        "entry_time": "2026-12-19T10:50:00+00:00",
+        "exit_time": "2026-12-19T11:02:00+00:00",
+        "bars_held": 12,
+        "pnl_pct": -0.024355971896957596,
+        "pnl_usdt": -0.00019450126115527766,
+        "balance_after": 0.7983827921357449,
+        "exit_reason": "\u0446\u0435\u043b\u044c",
+        "adx_at_entry": 18.482457338382257,
+        "rsi_at_entry": 26.85649155585031,
+        "paper": true
       }
     ]
   },
   "APTUSDT": {
-    "balance_usdt": 1.429907745652182,
+    "balance_usdt": 1.4149514541458263,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -574993,13 +576217,67 @@
         "adx_at_entry": 22.384975652228295,
         "rsi_at_entry": 31.020434968770815,
         "paper": true
+      },
+      {
+        "symbol": "APTUSDT",
+        "side": "LONG",
+        "entry_price": 0.3808,
+        "exit_price": 0.3811,
+        "entry_ts": 1797680700000,
+        "exit_ts": 1797681900000,
+        "entry_time": "2026-12-19T11:45:00+00:00",
+        "exit_time": "2026-12-19T12:05:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.12121848739496667,
+        "pnl_usdt": -0.001733312540423082,
+        "balance_after": 1.428174433111759,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 17.34302370079429,
+        "rsi_at_entry": 23.149606519033014,
+        "paper": true
+      },
+      {
+        "symbol": "APTUSDT",
+        "side": "LONG",
+        "entry_price": 0.3792,
+        "exit_price": 0.3777,
+        "entry_ts": 1797682020000,
+        "exit_ts": 1797683220000,
+        "entry_time": "2026-12-19T12:07:00+00:00",
+        "exit_time": "2026-12-19T12:27:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.595569620253165,
+        "pnl_usdt": -0.008505773047836618,
+        "balance_after": 1.4196686600639223,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 24.423589483446015,
+        "rsi_at_entry": 21.771772507788697,
+        "paper": true
+      },
+      {
+        "symbol": "APTUSDT",
+        "side": "LONG",
+        "entry_price": 0.378,
+        "exit_price": 0.3775,
+        "entry_ts": 1797685560000,
+        "exit_ts": 1797686760000,
+        "entry_time": "2026-12-19T13:06:00+00:00",
+        "exit_time": "2026-12-19T13:26:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.3322751322751324,
+        "pnl_usdt": -0.00471720591809599,
+        "balance_after": 1.4149514541458263,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 21.926456648243946,
+        "rsi_at_entry": 26.368013922627867,
+        "paper": true
       }
     ]
   },
   "AEROUSDT": {
     "balance_usdt": 0.7577637555226012,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -585535,9 +586813,9 @@
     ]
   },
   "STXUSDT": {
-    "balance_usdt": 1.1323666811616315,
+    "balance_usdt": 1.1266583593112345,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -593369,13 +594647,31 @@
         "adx_at_entry": 24.545165953887924,
         "rsi_at_entry": 29.00275231299851,
         "paper": true
+      },
+      {
+        "symbol": "STXUSDT",
+        "side": "LONG",
+        "entry_price": 0.1973,
+        "exit_price": 0.1967,
+        "entry_ts": 1797680700000,
+        "exit_ts": 1797681900000,
+        "entry_time": "2026-12-19T11:45:00+00:00",
+        "exit_time": "2026-12-19T12:05:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.5041054232133753,
+        "pnl_usdt": -0.005708321850397047,
+        "balance_after": 1.1266583593112345,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 15.198978502013237,
+        "rsi_at_entry": 34.81111937403844,
+        "paper": true
       }
     ]
   },
   "VIRTUALUSDT": {
     "balance_usdt": 0.9322922209556893,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -604271,9 +605567,9 @@
     ]
   },
   "PYTHUSDT": {
-    "balance_usdt": 1.1268475829650972,
+    "balance_usdt": 1.1249040370207253,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -614013,13 +615309,49 @@
         "adx_at_entry": 24.08509163161849,
         "rsi_at_entry": 27.271033629605114,
         "paper": true
+      },
+      {
+        "symbol": "PYTHUSDT",
+        "side": "LONG",
+        "entry_price": 0.04394,
+        "exit_price": 0.0442,
+        "entry_ts": 1797677400000,
+        "exit_ts": 1797678480000,
+        "entry_time": "2026-12-19T10:50:00+00:00",
+        "exit_time": "2026-12-19T11:08:00+00:00",
+        "bars_held": 18,
+        "pnl_pct": 0.3917159763313684,
+        "pnl_usdt": 0.004414042011378072,
+        "balance_after": 1.1312616249764753,
+        "exit_reason": "\u0446\u0435\u043b\u044c",
+        "adx_at_entry": 18.793429381921268,
+        "rsi_at_entry": 27.29246168087178,
+        "paper": true
+      },
+      {
+        "symbol": "PYTHUSDT",
+        "side": "LONG",
+        "entry_price": 0.0442,
+        "exit_price": 0.04404,
+        "entry_ts": 1797681480000,
+        "exit_ts": 1797681720000,
+        "entry_time": "2026-12-19T11:58:00+00:00",
+        "exit_time": "2026-12-19T12:02:00+00:00",
+        "bars_held": 4,
+        "pnl_pct": -0.5619909502262452,
+        "pnl_usdt": -0.0063575879557500325,
+        "balance_after": 1.1249040370207253,
+        "exit_reason": "\u0441\u0442\u043e\u043f",
+        "adx_at_entry": 24.884702306229137,
+        "rsi_at_entry": 25.55321976476681,
+        "paper": true
       }
     ]
   },
   "ZROUSDT": {
-    "balance_usdt": 1.0490195920562262,
+    "balance_usdt": 1.048364495914832,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -624551,13 +625883,31 @@
         "adx_at_entry": 22.908555163679804,
         "rsi_at_entry": 25.00488567607259,
         "paper": true
+      },
+      {
+        "symbol": "ZROUSDT",
+        "side": "LONG",
+        "entry_price": 0.727,
+        "exit_price": 0.728,
+        "entry_ts": 1797685200000,
+        "exit_ts": 1797686400000,
+        "entry_time": "2026-12-19T13:00:00+00:00",
+        "exit_time": "2026-12-19T13:20:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.06244841815680868,
+        "pnl_usdt": -0.0006550961413942513,
+        "balance_after": 1.048364495914832,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 18.467533170660687,
+        "rsi_at_entry": 29.624107330934066,
+        "paper": true
       }
     ]
   },
   "TIAUSDT": {
     "balance_usdt": 1.2391945233360804,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -635203,7 +636553,7 @@
   "FETUSDT": {
     "balance_usdt": 0.8549746684418489,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -646911,7 +648261,7 @@
   "PENDLEUSDT": {
     "balance_usdt": 0.7631645438377218,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -656315,7 +657665,7 @@
   "LDOUSDT": {
     "balance_usdt": 1.0795566624253625,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -664727,9 +666077,9 @@
     ]
   },
   "SEIUSDT": {
-    "balance_usdt": 0.9491022468180379,
+    "balance_usdt": 0.9449211898322588,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -676881,23 +678231,68 @@
         "adx_at_entry": 23.73738120411636,
         "rsi_at_entry": 32.53010754002848,
         "paper": true
+      },
+      {
+        "symbol": "SEIUSDT",
+        "side": "LONG",
+        "entry_price": 0.03136,
+        "exit_price": 0.03144,
+        "entry_ts": 1797676980000,
+        "exit_ts": 1797678120000,
+        "entry_time": "2026-12-19T10:43:00+00:00",
+        "exit_time": "2026-12-19T11:02:00+00:00",
+        "bars_held": 19,
+        "pnl_pct": 0.05510204081633824,
+        "pnl_usdt": 0.0005229747074304569,
+        "balance_after": 0.9496252215254684,
+        "exit_reason": "\u0446\u0435\u043b\u044c",
+        "adx_at_entry": null,
+        "rsi_at_entry": 34.844323481751815,
+        "paper": true
+      },
+      {
+        "symbol": "SEIUSDT",
+        "side": "LONG",
+        "entry_price": 0.03136,
+        "exit_price": 0.0314,
+        "entry_ts": 1797682980000,
+        "exit_ts": 1797684180000,
+        "entry_time": "2026-12-19T12:23:00+00:00",
+        "exit_time": "2026-12-19T12:43:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.07244897959184193,
+        "pnl_usdt": -0.0006879937829420424,
+        "balance_after": 0.9489372277425263,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 23.55019650355259,
+        "rsi_at_entry": 26.344916024974395,
+        "paper": true
+      },
+      {
+        "symbol": "SEIUSDT",
+        "side": "LONG",
+        "entry_price": 0.03136,
+        "exit_price": 0.03129,
+        "entry_ts": 1797685920000,
+        "exit_ts": 1797687120000,
+        "entry_time": "2026-12-19T13:12:00+00:00",
+        "exit_time": "2026-12-19T13:32:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.4232142857142877,
+        "pnl_usdt": -0.0040160379102675,
+        "balance_after": 0.9449211898322588,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 21.805896511613525,
+        "rsi_at_entry": 34.54088675114309,
+        "paper": true
       }
     ]
   },
   "RAYUSDT": {
-    "balance_usdt": 0.903605692255497,
+    "balance_usdt": 0.9030671940114383,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
-    "position": {
-      "side": "LONG",
-      "entry_price": 1.282,
-      "entry_ts": 1797665040000,
-      "target": 1.286915,
-      "stop": 1.2761879091541855,
-      "bars_held": 18,
-      "adx_at_entry": 21.56353431420879,
-      "rsi_at_entry": 22.359004259681328
-    },
+    "last_processed_ts": 1797687300000,
+    "position": null,
     "trades": [
       {
         "symbol": "RAYUSDT",
@@ -687428,13 +688823,31 @@
         "adx_at_entry": 22.628481153332586,
         "rsi_at_entry": 21.44399865837856,
         "paper": true
+      },
+      {
+        "symbol": "RAYUSDT",
+        "side": "LONG",
+        "entry_price": 1.282,
+        "exit_price": 1.2838,
+        "entry_ts": 1797665040000,
+        "exit_ts": 1797675480000,
+        "entry_time": "2026-12-19T07:24:00+00:00",
+        "exit_time": "2026-12-19T10:18:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.059594383775349175,
+        "pnl_usdt": -0.000538498244058716,
+        "balance_after": 0.9030671940114383,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 21.56353431420879,
+        "rsi_at_entry": 22.359004259681328,
+        "paper": true
       }
     ]
   },
   "MONUSDT": {
     "balance_usdt": 1.3382756518157344,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -695650,8 +697063,17 @@
   "KITEUSDT": {
     "balance_usdt": 1.2470465987259371,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
-    "position": null,
+    "last_processed_ts": 1797687300000,
+    "position": {
+      "side": "LONG",
+      "entry_price": 0.06518,
+      "entry_ts": 1797687060000,
+      "target": 0.06537299999999999,
+      "stop": 0.06493113055631518,
+      "bars_held": 4,
+      "adx_at_entry": 24.14510753089894,
+      "rsi_at_entry": 22.247383273602125
+    },
     "trades": [
       {
         "symbol": "KITEUSDT",
@@ -704332,9 +705754,9 @@
     ]
   },
   "BONKUSDT": {
-    "balance_usdt": 1.208381036567605,
+    "balance_usdt": 1.2036030023174937,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -712490,13 +713912,31 @@
         "adx_at_entry": 18.255361155784996,
         "rsi_at_entry": 29.314228861262364,
         "paper": true
+      },
+      {
+        "symbol": "BONKUSDT",
+        "side": "LONG",
+        "entry_price": 2.047e-06,
+        "exit_price": 2.043e-06,
+        "entry_ts": 1797687120000,
+        "exit_ts": 1797687240000,
+        "entry_time": "2026-12-19T13:32:00+00:00",
+        "exit_time": "2026-12-19T13:34:00+00:00",
+        "bars_held": 2,
+        "pnl_pct": -0.3954079140205118,
+        "pnl_usdt": -0.004778034250111363,
+        "balance_after": 1.2036030023174937,
+        "exit_reason": "\u0441\u0442\u043e\u043f",
+        "adx_at_entry": 18.881796115311435,
+        "rsi_at_entry": 21.916725327175982,
+        "paper": true
       }
     ]
   },
   "XTZUSDT": {
-    "balance_usdt": 1.8055376320881416,
+    "balance_usdt": 1.804730186687456,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -719122,13 +720562,31 @@
         "adx_at_entry": null,
         "rsi_at_entry": 0.0,
         "paper": true
+      },
+      {
+        "symbol": "XTZUSDT",
+        "side": "LONG",
+        "entry_price": 0.1932,
+        "exit_price": 0.1935,
+        "entry_ts": 1797685320000,
+        "exit_ts": 1797686520000,
+        "entry_time": "2026-12-19T13:02:00+00:00",
+        "exit_time": "2026-12-19T13:22:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.04472049689441268,
+        "pnl_usdt": -0.000807445400685447,
+        "balance_after": 1.804730186687456,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 22.538333150141234,
+        "rsi_at_entry": 32.24331696036759,
+        "paper": true
       }
     ]
   },
   "SYRUPUSDT": {
-    "balance_usdt": 1.3684052073781754,
+    "balance_usdt": 1.35319620141797,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -726294,13 +727752,49 @@
         "adx_at_entry": 16.080637970893644,
         "rsi_at_entry": 21.53364553104926,
         "paper": true
+      },
+      {
+        "symbol": "SYRUPUSDT",
+        "side": "LONG",
+        "entry_price": 0.0701,
+        "exit_price": 0.0696,
+        "entry_ts": 1797676740000,
+        "exit_ts": 1797676920000,
+        "entry_time": "2026-12-19T10:39:00+00:00",
+        "exit_time": "2026-12-19T10:42:00+00:00",
+        "bars_held": 3,
+        "pnl_pct": -0.9132667617689023,
+        "pnl_usdt": -0.01249718992529969,
+        "balance_after": 1.3559080174528757,
+        "exit_reason": "\u0441\u0442\u043e\u043f",
+        "adx_at_entry": null,
+        "rsi_at_entry": 0.0,
+        "paper": true
+      },
+      {
+        "symbol": "SYRUPUSDT",
+        "side": "LONG",
+        "entry_price": 0.0696,
+        "exit_price": 0.0696,
+        "entry_ts": 1797676980000,
+        "exit_ts": 1797678180000,
+        "entry_time": "2026-12-19T10:43:00+00:00",
+        "exit_time": "2026-12-19T11:03:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.2,
+        "pnl_usdt": -0.0027118160349057785,
+        "balance_after": 1.35319620141797,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": null,
+        "rsi_at_entry": 0.0,
+        "paper": true
       }
     ]
   },
   "ENSUSDT": {
     "balance_usdt": 1.070845468651662,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -734622,9 +736116,9 @@
     ]
   },
   "OPUSDT": {
-    "balance_usdt": 1.0141393259943001,
+    "balance_usdt": 1.0026635291107122,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -744742,13 +746236,49 @@
         "adx_at_entry": 19.875057351097414,
         "rsi_at_entry": 32.368597929378694,
         "paper": true
+      },
+      {
+        "symbol": "OPUSDT",
+        "side": "LONG",
+        "entry_price": 0.06544,
+        "exit_price": 0.06516,
+        "entry_ts": 1797676740000,
+        "exit_ts": 1797677340000,
+        "entry_time": "2026-12-19T10:39:00+00:00",
+        "exit_time": "2026-12-19T10:49:00+00:00",
+        "bars_held": 10,
+        "pnl_pct": -0.6278728606357007,
+        "pnl_usdt": -0.006367505596952094,
+        "balance_after": 1.007771820397348,
+        "exit_reason": "\u0441\u0442\u043e\u043f",
+        "adx_at_entry": null,
+        "rsi_at_entry": 30.90750244889952,
+        "paper": true
+      },
+      {
+        "symbol": "OPUSDT",
+        "side": "LONG",
+        "entry_price": 0.06517,
+        "exit_price": 0.06497,
+        "entry_ts": 1797682320000,
+        "exit_ts": 1797682920000,
+        "entry_time": "2026-12-19T12:12:00+00:00",
+        "exit_time": "2026-12-19T12:22:00+00:00",
+        "bars_held": 10,
+        "pnl_pct": -0.5068896731625069,
+        "pnl_usdt": -0.005108291286635813,
+        "balance_after": 1.0026635291107122,
+        "exit_reason": "\u0441\u0442\u043e\u043f",
+        "adx_at_entry": 21.784524102962305,
+        "rsi_at_entry": 34.65833903549483,
+        "paper": true
       }
     ]
   },
   "XPLUSDT": {
-    "balance_usdt": 0.9795902366097538,
+    "balance_usdt": 0.9754961637459348,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -757620,22 +759150,112 @@
         "adx_at_entry": 20.258197711345893,
         "rsi_at_entry": 32.59672784559879,
         "paper": true
+      },
+      {
+        "symbol": "XPLUSDT",
+        "side": "LONG",
+        "entry_price": 0.02587,
+        "exit_price": 0.02588,
+        "entry_ts": 1797676980000,
+        "exit_ts": 1797678180000,
+        "entry_time": "2026-12-19T10:43:00+00:00",
+        "exit_time": "2026-12-19T11:03:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.1613451874758423,
+        "pnl_usdt": -0.0015805217037531127,
+        "balance_after": 0.9780097149060006,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": null,
+        "rsi_at_entry": 27.304446207770567,
+        "paper": true
+      },
+      {
+        "symbol": "XPLUSDT",
+        "side": "LONG",
+        "entry_price": 0.02583,
+        "exit_price": 0.02581,
+        "entry_ts": 1797680700000,
+        "exit_ts": 1797681900000,
+        "entry_time": "2026-12-19T11:45:00+00:00",
+        "exit_time": "2026-12-19T12:05:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.2774293457220255,
+        "pnl_usdt": -0.0027132859531615594,
+        "balance_after": 0.9752964289528391,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 15.887992428276718,
+        "rsi_at_entry": 29.558081738095055,
+        "paper": true
+      },
+      {
+        "symbol": "XPLUSDT",
+        "side": "LONG",
+        "entry_price": 0.02578,
+        "exit_price": 0.02586,
+        "entry_ts": 1797681960000,
+        "exit_ts": 1797682560000,
+        "entry_time": "2026-12-19T12:06:00+00:00",
+        "exit_time": "2026-12-19T12:16:00+00:00",
+        "bars_held": 10,
+        "pnl_pct": 0.11031807602792942,
+        "pnl_usdt": 0.0010759282559898997,
+        "balance_after": 0.976372357208829,
+        "exit_reason": "\u0446\u0435\u043b\u044c",
+        "adx_at_entry": 14.117174792406031,
+        "rsi_at_entry": 33.06214674776709,
+        "paper": true
+      },
+      {
+        "symbol": "XPLUSDT",
+        "side": "LONG",
+        "entry_price": 0.02571,
+        "exit_price": 0.02584,
+        "entry_ts": 1797683340000,
+        "exit_ts": 1797684360000,
+        "entry_time": "2026-12-19T12:29:00+00:00",
+        "exit_time": "2026-12-19T12:46:00+00:00",
+        "bars_held": 17,
+        "pnl_pct": 0.3056398288603585,
+        "pnl_usdt": 0.0029841828016129446,
+        "balance_after": 0.9793565400104419,
+        "exit_reason": "\u0446\u0435\u043b\u044c",
+        "adx_at_entry": 15.919722831418834,
+        "rsi_at_entry": 27.639486068935057,
+        "paper": true
+      },
+      {
+        "symbol": "XPLUSDT",
+        "side": "LONG",
+        "entry_price": 0.02575,
+        "exit_price": 0.0257,
+        "entry_ts": 1797685920000,
+        "exit_ts": 1797687120000,
+        "entry_time": "2026-12-19T13:12:00+00:00",
+        "exit_time": "2026-12-19T13:32:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.3941747572815455,
+        "pnl_usdt": -0.0038603762645070816,
+        "balance_after": 0.9754961637459348,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 21.441548800173557,
+        "rsi_at_entry": 34.199068503622016,
+        "paper": true
       }
     ]
   },
   "JTOUSDT": {
-    "balance_usdt": 0.9265031945706931,
+    "balance_usdt": 0.9188559217989959,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": {
       "side": "LONG",
-      "entry_price": 0.1599,
-      "entry_ts": 1797665400000,
-      "target": 0.16057999999999997,
-      "stop": 0.1589153173099927,
-      "bars_held": 12,
-      "adx_at_entry": 23.637702564529118,
-      "rsi_at_entry": 24.107124892367807
+      "entry_price": 0.158,
+      "entry_ts": 1797687060000,
+      "target": 0.158465,
+      "stop": 0.15740300753773603,
+      "bars_held": 4,
+      "adx_at_entry": 23.614807861320124,
+      "rsi_at_entry": 25.377414544226795
     },
     "trades": [
       {
@@ -768797,14 +770417,41 @@
         "adx_at_entry": 19.222698118160924,
         "rsi_at_entry": 21.65793718361553,
         "paper": true
+      },
+      {
+        "symbol": "JTOUSDT",
+        "side": "LONG",
+        "entry_price": 0.1599,
+        "exit_price": 0.1589,
+        "entry_ts": 1797665400000,
+        "exit_ts": 1797675720000,
+        "entry_time": "2026-12-19T07:30:00+00:00",
+        "exit_time": "2026-12-19T10:22:00+00:00",
+        "bars_held": 18,
+        "pnl_pct": -0.8253908692932916,
+        "pnl_usdt": -0.007647272771697189,
+        "balance_after": 0.9188559217989959,
+        "exit_reason": "\u0441\u0442\u043e\u043f",
+        "adx_at_entry": 23.637702564529118,
+        "rsi_at_entry": 24.107124892367807,
+        "paper": true
       }
     ]
   },
   "GRASSUSDT": {
-    "balance_usdt": 1.005737293501111,
+    "balance_usdt": 1.0003311016563068,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
-    "position": null,
+    "last_processed_ts": 1797687300000,
+    "position": {
+      "side": "LONG",
+      "entry_price": 0.3193,
+      "entry_ts": 1797686160000,
+      "target": 0.3212,
+      "stop": 0.3165519097540291,
+      "bars_held": 19,
+      "adx_at_entry": 23.10650222645108,
+      "rsi_at_entry": 30.008361012263677
+    },
     "trades": [
       {
         "symbol": "GRASSUSDT",
@@ -779371,14 +781018,77 @@
         "adx_at_entry": 24.51324855697007,
         "rsi_at_entry": 21.347050303685847,
         "paper": true
+      },
+      {
+        "symbol": "GRASSUSDT",
+        "side": "LONG",
+        "entry_price": 0.3204,
+        "exit_price": 0.321,
+        "entry_ts": 1797677280000,
+        "exit_ts": 1797678480000,
+        "entry_time": "2026-12-19T10:48:00+00:00",
+        "exit_time": "2026-12-19T11:08:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.012734082397007074,
+        "pnl_usdt": -0.00012807141565174263,
+        "balance_after": 1.0056092220854593,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 17.17569484990731,
+        "rsi_at_entry": 25.019321461984376,
+        "paper": true
+      },
+      {
+        "symbol": "GRASSUSDT",
+        "side": "LONG",
+        "entry_price": 0.3203,
+        "exit_price": 0.3204,
+        "entry_ts": 1797679380000,
+        "exit_ts": 1797680580000,
+        "entry_time": "2026-12-19T11:23:00+00:00",
+        "exit_time": "2026-12-19T11:43:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.16877926943489088,
+        "pnl_usdt": -0.0016972598984057452,
+        "balance_after": 1.0039119621870536,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 20.853395926395912,
+        "rsi_at_entry": 32.24654858027384,
+        "paper": true
+      },
+      {
+        "symbol": "GRASSUSDT",
+        "side": "LONG",
+        "entry_price": 0.3191,
+        "exit_price": 0.3186,
+        "entry_ts": 1797680700000,
+        "exit_ts": 1797681900000,
+        "entry_time": "2026-12-19T11:45:00+00:00",
+        "exit_time": "2026-12-19T12:05:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.35669069257286135,
+        "pnl_usdt": -0.003580860530746799,
+        "balance_after": 1.0003311016563068,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 24.15464044225938,
+        "rsi_at_entry": 16.660916316812475,
+        "paper": true
       }
     ]
   },
   "STRKUSDT": {
     "balance_usdt": 1.2417365967831997,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
-    "position": null,
+    "last_processed_ts": 1797687300000,
+    "position": {
+      "side": "LONG",
+      "entry_price": 0.04678,
+      "entry_ts": 1797686640000,
+      "target": 0.047439999999999996,
+      "stop": 0.04579255886251382,
+      "bars_held": 11,
+      "adx_at_entry": 20.24161520079403,
+      "rsi_at_entry": 32.91421690644766
+    },
     "trades": [
       {
         "symbol": "STRKUSDT",
@@ -790939,9 +792649,9 @@
     ]
   },
   "WIFUSDT": {
-    "balance_usdt": 1.2493860294016568,
+    "balance_usdt": 1.249977247522742,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -799133,13 +800843,31 @@
         "adx_at_entry": 19.3185184627329,
         "rsi_at_entry": 20.15176391260748,
         "paper": true
+      },
+      {
+        "symbol": "WIFUSDT",
+        "side": "LONG",
+        "entry_price": 0.1213,
+        "exit_price": 0.1216,
+        "entry_ts": 1797676560000,
+        "exit_ts": 1797676680000,
+        "entry_time": "2026-12-19T10:36:00+00:00",
+        "exit_time": "2026-12-19T10:38:00+00:00",
+        "bars_held": 2,
+        "pnl_pct": 0.04732069249793461,
+        "pnl_usdt": 0.0005912181210852019,
+        "balance_after": 1.249977247522742,
+        "exit_reason": "\u0446\u0435\u043b\u044c",
+        "adx_at_entry": null,
+        "rsi_at_entry": 31.582913942380372,
+        "paper": true
       }
     ]
   },
   "JASMYUSDT": {
-    "balance_usdt": 1.358342970589196,
+    "balance_usdt": 1.3575174687351588,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -806917,13 +808645,31 @@
         "adx_at_entry": 24.882519585503694,
         "rsi_at_entry": 22.78658181401846,
         "paper": true
+      },
+      {
+        "symbol": "JASMYUSDT",
+        "side": "LONG",
+        "entry_price": 0.002873,
+        "exit_price": 0.002877,
+        "entry_ts": 1797677400000,
+        "exit_ts": 1797678600000,
+        "entry_time": "2026-12-19T10:50:00+00:00",
+        "exit_time": "2026-12-19T11:10:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.06077271145145621,
+        "pnl_usdt": -0.0008255018540372916,
+        "balance_after": 1.3575174687351588,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 24.452284359134804,
+        "rsi_at_entry": 10.906696730554785,
+        "paper": true
       }
     ]
   },
   "AIUSDT": {
-    "balance_usdt": 0.8870136247013907,
+    "balance_usdt": 0.8852395974519879,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -816375,13 +818121,31 @@
         "adx_at_entry": 7.142857142857143,
         "rsi_at_entry": 0.0,
         "paper": true
+      },
+      {
+        "symbol": "AIUSDT",
+        "side": "LONG",
+        "entry_price": 0.010727,
+        "exit_price": 0.010727,
+        "entry_ts": 1797683220000,
+        "exit_ts": 1797684420000,
+        "entry_time": "2026-12-19T12:27:00+00:00",
+        "exit_time": "2026-12-19T12:47:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.2,
+        "pnl_usdt": -0.0017740272494027876,
+        "balance_after": 0.8852395974519879,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 7.142857142857143,
+        "rsi_at_entry": 0.0,
+        "paper": true
       }
     ]
   },
   "COMPUSDT": {
-    "balance_usdt": 1.3827676776345958,
+    "balance_usdt": 1.3826259898649713,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -823493,6 +825257,24 @@
         "adx_at_entry": null,
         "rsi_at_entry": 14.80585077433426,
         "paper": true
+      },
+      {
+        "symbol": "COMPUSDT",
+        "side": "LONG",
+        "entry_price": 10.54,
+        "exit_price": 10.56,
+        "entry_ts": 1797676560000,
+        "exit_ts": 1797677760000,
+        "entry_time": "2026-12-19T10:36:00+00:00",
+        "exit_time": "2026-12-19T10:56:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.010246679316875229,
+        "pnl_usdt": -0.00014168776962453222,
+        "balance_after": 1.3826259898649713,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": null,
+        "rsi_at_entry": 0.0,
+        "paper": true
       }
     ]
   },
@@ -823649,9 +825431,9 @@
     ]
   },
   "EDGEUSDT": {
-    "balance_usdt": 0.868954684691003,
+    "balance_usdt": 0.8658533526991978,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -835083,13 +836865,31 @@
         "adx_at_entry": null,
         "rsi_at_entry": 26.581629035807154,
         "paper": true
+      },
+      {
+        "symbol": "EDGEUSDT",
+        "side": "LONG",
+        "entry_price": 0.1912,
+        "exit_price": 0.1909,
+        "entry_ts": 1797685680000,
+        "exit_ts": 1797686880000,
+        "entry_time": "2026-12-19T13:08:00+00:00",
+        "exit_time": "2026-12-19T13:28:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.35690376569038834,
+        "pnl_usdt": -0.0031013319918051785,
+        "balance_after": 0.8658533526991978,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 24.8517072235601,
+        "rsi_at_entry": 20.471637245962427,
+        "paper": true
       }
     ]
   },
   "EIGENUSDT": {
-    "balance_usdt": 1.0724527983502739,
+    "balance_usdt": 1.0759523811659433,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -842597,23 +844397,32 @@
         "adx_at_entry": 19.753047597792683,
         "rsi_at_entry": 21.85834856051372,
         "paper": true
+      },
+      {
+        "symbol": "EIGENUSDT",
+        "side": "LONG",
+        "entry_price": 0.076,
+        "exit_price": 0.0764,
+        "entry_ts": 1797677460000,
+        "exit_ts": 1797678660000,
+        "entry_time": "2026-12-19T10:51:00+00:00",
+        "exit_time": "2026-12-19T11:11:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": 0.32631578947368106,
+        "pnl_usdt": 0.003499582815669422,
+        "balance_after": 1.0759523811659433,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 17.860117901106072,
+        "rsi_at_entry": 29.957043951525023,
+        "paper": true
       }
     ]
   },
   "2ZUSDT": {
-    "balance_usdt": 1.2157070894789477,
+    "balance_usdt": 1.2095756708817345,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
-    "position": {
-      "side": "LONG",
-      "entry_price": 0.013608,
-      "entry_ts": 1797665100000,
-      "target": 0.013656800000000002,
-      "stop": 0.01356317857655094,
-      "bars_held": 17,
-      "adx_at_entry": 23.47360075068505,
-      "rsi_at_entry": 11.255684335038438
-    },
+    "last_processed_ts": 1797687300000,
+    "position": null,
     "trades": [
       {
         "symbol": "2ZUSDT",
@@ -850336,13 +852145,67 @@
         "adx_at_entry": 18.901880597261275,
         "rsi_at_entry": 22.887756722937084,
         "paper": true
+      },
+      {
+        "symbol": "2ZUSDT",
+        "side": "LONG",
+        "entry_price": 0.013608,
+        "exit_price": 0.013594,
+        "entry_ts": 1797665100000,
+        "exit_ts": 1797675540000,
+        "entry_time": "2026-12-19T07:25:00+00:00",
+        "exit_time": "2026-12-19T10:19:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.3028806584362149,
+        "pnl_usdt": -0.0036821416372694316,
+        "balance_after": 1.2120249478416782,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 23.47360075068505,
+        "rsi_at_entry": 11.255684335038438,
+        "paper": true
+      },
+      {
+        "symbol": "2ZUSDT",
+        "side": "LONG",
+        "entry_price": 0.013536,
+        "exit_price": 0.013586,
+        "entry_ts": 1797676980000,
+        "exit_ts": 1797677160000,
+        "entry_time": "2026-12-19T10:43:00+00:00",
+        "exit_time": "2026-12-19T10:46:00+00:00",
+        "bars_held": 3,
+        "pnl_pct": 0.1693853427896087,
+        "pnl_usdt": 0.002052992612597171,
+        "balance_after": 1.2140779404542754,
+        "exit_reason": "\u0446\u0435\u043b\u044c",
+        "adx_at_entry": null,
+        "rsi_at_entry": 0.0,
+        "paper": true
+      },
+      {
+        "symbol": "2ZUSDT",
+        "side": "LONG",
+        "entry_price": 0.013463,
+        "exit_price": 0.01344,
+        "entry_ts": 1797680640000,
+        "exit_ts": 1797681840000,
+        "entry_time": "2026-12-19T11:44:00+00:00",
+        "exit_time": "2026-12-19T12:04:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.3708385946668552,
+        "pnl_usdt": -0.004502269572540962,
+        "balance_after": 1.2095756708817345,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 23.45609947560709,
+        "rsi_at_entry": 18.20612081133065,
+        "paper": true
       }
     ]
   },
   "FARTCOINUSDT": {
     "balance_usdt": 1.0475010832324585,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -861564,7 +863427,7 @@
   "AXSUSDT": {
     "balance_usdt": 1.6529495653215083,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -868446,9 +870309,9 @@
     ]
   },
   "CHZUSDT": {
-    "balance_usdt": 1.670545605937406,
+    "balance_usdt": 1.6672045147255312,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -874678,13 +876541,31 @@
         "adx_at_entry": 7.142857142857143,
         "rsi_at_entry": 0.0,
         "paper": true
+      },
+      {
+        "symbol": "CHZUSDT",
+        "side": "LONG",
+        "entry_price": 0.00687,
+        "exit_price": 0.00687,
+        "entry_ts": 1797681780000,
+        "exit_ts": 1797682980000,
+        "entry_time": "2026-12-19T12:03:00+00:00",
+        "exit_time": "2026-12-19T12:23:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.2,
+        "pnl_usdt": -0.003341091211874758,
+        "balance_after": 1.6672045147255312,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 7.142857142857143,
+        "rsi_at_entry": 0.0,
+        "paper": true
       }
     ]
   },
   "MANAUSDT": {
-    "balance_usdt": 1.2884846913522925,
+    "balance_usdt": 1.2859077219695878,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -882120,13 +884001,31 @@
         "adx_at_entry": 7.142857142857143,
         "rsi_at_entry": 0.0,
         "paper": true
+      },
+      {
+        "symbol": "MANAUSDT",
+        "side": "LONG",
+        "entry_price": 0.05061,
+        "exit_price": 0.05061,
+        "entry_ts": 1797676920000,
+        "exit_ts": 1797678120000,
+        "entry_time": "2026-12-19T10:42:00+00:00",
+        "exit_time": "2026-12-19T11:02:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.2,
+        "pnl_usdt": -0.002576969382704686,
+        "balance_after": 1.2859077219695878,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": null,
+        "rsi_at_entry": 0.0,
+        "paper": true
       }
     ]
   },
   "SKRUSDT": {
     "balance_usdt": 1.257215942926444,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -888990,9 +890889,9 @@
     ]
   },
   "APEUSDT": {
-    "balance_usdt": 1.2823668310275234,
+    "balance_usdt": 1.2675286252590452,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -898696,6 +900595,42 @@
         "adx_at_entry": 19.24564105449915,
         "rsi_at_entry": 29.316978506010656,
         "paper": true
+      },
+      {
+        "symbol": "APEUSDT",
+        "side": "LONG",
+        "entry_price": 0.0527,
+        "exit_price": 0.0523,
+        "entry_ts": 1797680640000,
+        "exit_ts": 1797681720000,
+        "entry_time": "2026-12-19T11:44:00+00:00",
+        "exit_time": "2026-12-19T12:02:00+00:00",
+        "bars_held": 18,
+        "pnl_pct": -0.9590132827324434,
+        "pnl_usdt": -0.012298068242909022,
+        "balance_after": 1.2700687627846143,
+        "exit_reason": "\u0441\u0442\u043e\u043f",
+        "adx_at_entry": 21.647510315021407,
+        "rsi_at_entry": 23.665186484327506,
+        "paper": true
+      },
+      {
+        "symbol": "APEUSDT",
+        "side": "LONG",
+        "entry_price": 0.0521,
+        "exit_price": 0.0521,
+        "entry_ts": 1797685080000,
+        "exit_ts": 1797686280000,
+        "entry_time": "2026-12-19T12:58:00+00:00",
+        "exit_time": "2026-12-19T13:18:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.2,
+        "pnl_usdt": -0.0025401375255691416,
+        "balance_after": 1.2675286252590452,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 15.777920513703041,
+        "rsi_at_entry": 23.14666326003686,
+        "paper": true
       }
     ]
   },
@@ -899016,7 +900951,7 @@
   "KMNOUSDT": {
     "balance_usdt": 1.1051322130340293,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -906834,9 +908769,9 @@
     ]
   },
   "ZAMAUSDT": {
-    "balance_usdt": 1.3460476472664824,
+    "balance_usdt": 1.334026244959579,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -914938,13 +916873,31 @@
         "adx_at_entry": 13.570905491995449,
         "rsi_at_entry": 0.8290727331357033,
         "paper": true
+      },
+      {
+        "symbol": "ZAMAUSDT",
+        "side": "LONG",
+        "entry_price": 0.035349,
+        "exit_price": 0.035104,
+        "entry_ts": 1797677040000,
+        "exit_ts": 1797677340000,
+        "entry_time": "2026-12-19T10:44:00+00:00",
+        "exit_time": "2026-12-19T10:49:00+00:00",
+        "bars_held": 5,
+        "pnl_pct": -0.8930889134063065,
+        "pnl_usdt": -0.012021402306903406,
+        "balance_after": 1.334026244959579,
+        "exit_reason": "\u0441\u0442\u043e\u043f",
+        "adx_at_entry": null,
+        "rsi_at_entry": 0.0,
+        "paper": true
       }
     ]
   },
   "1INCHUSDT": {
     "balance_usdt": 1.6101019124513842,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -920836,9 +922789,9 @@
     ]
   },
   "ZENUSDT": {
-    "balance_usdt": 1.630205343623272,
+    "balance_usdt": 1.631397694117394,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -928400,13 +930353,31 @@
         "adx_at_entry": 13.029095692046406,
         "rsi_at_entry": 30.863976497134942,
         "paper": true
+      },
+      {
+        "symbol": "ZENUSDT",
+        "side": "LONG",
+        "entry_price": 3.295,
+        "exit_price": 3.304,
+        "entry_ts": 1797677340000,
+        "exit_ts": 1797678540000,
+        "entry_time": "2026-12-19T10:49:00+00:00",
+        "exit_time": "2026-12-19T11:09:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": 0.07314112291350217,
+        "pnl_usdt": 0.0011923504941220298,
+        "balance_after": 1.631397694117394,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 21.74094241279013,
+        "rsi_at_entry": 17.26250323692412,
+        "paper": true
       }
     ]
   },
   "SNXUSDT": {
     "balance_usdt": 1.3717356329486905,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -934316,9 +936287,9 @@
     ]
   },
   "AWEUSDT": {
-    "balance_usdt": 1.3703988799583973,
+    "balance_usdt": 1.367980604881455,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -943068,13 +945039,31 @@
         "adx_at_entry": 24.031088541722063,
         "rsi_at_entry": 28.942623267031735,
         "paper": true
+      },
+      {
+        "symbol": "AWEUSDT",
+        "side": "LONG",
+        "entry_price": 0.04249,
+        "exit_price": 0.0425,
+        "entry_ts": 1797676860000,
+        "exit_ts": 1797678060000,
+        "entry_time": "2026-12-19T10:41:00+00:00",
+        "exit_time": "2026-12-19T11:01:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.176465050600134,
+        "pnl_usdt": -0.0024182750769423667,
+        "balance_after": 1.367980604881455,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": null,
+        "rsi_at_entry": 25.46606010935247,
+        "paper": true
       }
     ]
   },
   "SANDUSDT": {
-    "balance_usdt": 1.3107234865470534,
+    "balance_usdt": 1.3033592901160589,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -950636,13 +952625,31 @@
         "adx_at_entry": 18.422110597228674,
         "rsi_at_entry": 22.2060810581317,
         "paper": true
+      },
+      {
+        "symbol": "SANDUSDT",
+        "side": "LONG",
+        "entry_price": 0.0304,
+        "exit_price": 0.03029,
+        "entry_ts": 1797676560000,
+        "exit_ts": 1797677760000,
+        "entry_time": "2026-12-19T10:36:00+00:00",
+        "exit_time": "2026-12-19T10:56:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.5618421052631546,
+        "pnl_usdt": -0.007364196430994507,
+        "balance_after": 1.3033592901160589,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": null,
+        "rsi_at_entry": 0.0,
+        "paper": true
       }
     ]
   },
   "IMXUSDT": {
-    "balance_usdt": 2.2130540360823154,
+    "balance_usdt": 2.2144657234182805,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -956638,13 +958645,67 @@
         "adx_at_entry": null,
         "rsi_at_entry": 13.719708837153348,
         "paper": true
+      },
+      {
+        "symbol": "IMXUSDT",
+        "side": "LONG",
+        "entry_price": 0.0754,
+        "exit_price": 0.0755,
+        "entry_ts": 1797677460000,
+        "exit_ts": 1797677700000,
+        "entry_time": "2026-12-19T10:51:00+00:00",
+        "exit_time": "2026-12-19T10:55:00+00:00",
+        "bars_held": 4,
+        "pnl_pct": -0.06737400530503598,
+        "pnl_usdt": -0.0014910231436733312,
+        "balance_after": 2.211563012938642,
+        "exit_reason": "\u0446\u0435\u043b\u044c",
+        "adx_at_entry": 9.62983201880924,
+        "rsi_at_entry": 22.894339532641638,
+        "paper": true
+      },
+      {
+        "symbol": "IMXUSDT",
+        "side": "LONG",
+        "entry_price": 0.0753,
+        "exit_price": 0.0755,
+        "entry_ts": 1797677820000,
+        "exit_ts": 1797678360000,
+        "entry_time": "2026-12-19T10:57:00+00:00",
+        "exit_time": "2026-12-19T11:06:00+00:00",
+        "bars_held": 9,
+        "pnl_pct": 0.06560424966798384,
+        "pnl_usdt": 0.0014508793205734172,
+        "balance_after": 2.2130138922592155,
+        "exit_reason": "\u0446\u0435\u043b\u044c",
+        "adx_at_entry": 16.920116387182127,
+        "rsi_at_entry": 27.232698670800715,
+        "paper": true
+      },
+      {
+        "symbol": "IMXUSDT",
+        "side": "LONG",
+        "entry_price": 0.0753,
+        "exit_price": 0.0755,
+        "entry_ts": 1797680280000,
+        "exit_ts": 1797680940000,
+        "entry_time": "2026-12-19T11:38:00+00:00",
+        "exit_time": "2026-12-19T11:49:00+00:00",
+        "bars_held": 11,
+        "pnl_pct": 0.06560424966798384,
+        "pnl_usdt": 0.001451831159064998,
+        "balance_after": 2.2144657234182805,
+        "exit_reason": "\u0446\u0435\u043b\u044c",
+        "adx_at_entry": 20.49798504765502,
+        "rsi_at_entry": 21.889362417035045,
+        "paper": true
       }
     ]
   },
   "SUSDT": {
-    "balance_usdt": 1.3066687564119128,
+    "balance_usdt": 1.3015909361446343,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -965430,13 +967491,31 @@
         "adx_at_entry": 21.463922504675903,
         "rsi_at_entry": 28.37278858709044,
         "paper": true
+      },
+      {
+        "symbol": "SUSDT",
+        "side": "LONG",
+        "entry_price": 0.02651,
+        "exit_price": 0.02646,
+        "entry_ts": 1797679140000,
+        "exit_ts": 1797680340000,
+        "entry_time": "2026-12-19T11:19:00+00:00",
+        "exit_time": "2026-12-19T11:39:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.3886080724254921,
+        "pnl_usdt": -0.005077820267278543,
+        "balance_after": 1.3015909361446343,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 19.293018011114835,
+        "rsi_at_entry": 33.77621745094173,
+        "paper": true
       }
     ]
   },
   "METUSDT": {
     "balance_usdt": 1.5157136822802681,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -970718,7 +972797,7 @@
   "ZKUSDT": {
     "balance_usdt": 1.0740586288963,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -978518,19 +980597,10 @@
     ]
   },
   "GLMUSDT": {
-    "balance_usdt": 1.8235976669363663,
+    "balance_usdt": 1.8223065409396206,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
-    "position": {
-      "side": "LONG",
-      "entry_price": 0.0774,
-      "entry_ts": 1797665220000,
-      "target": 0.07758999999999996,
-      "stop": 0.07722564404225837,
-      "bars_held": 15,
-      "adx_at_entry": 23.091860143780078,
-      "rsi_at_entry": 22.293046133604776
-    },
+    "last_processed_ts": 1797687300000,
+    "position": null,
     "trades": [
       {
         "symbol": "GLMUSDT",
@@ -984633,13 +986703,31 @@
         "adx_at_entry": 17.82041080841695,
         "rsi_at_entry": 28.838001693215077,
         "paper": true
+      },
+      {
+        "symbol": "GLMUSDT",
+        "side": "LONG",
+        "entry_price": 0.0774,
+        "exit_price": 0.0775,
+        "entry_ts": 1797665220000,
+        "exit_ts": 1797675660000,
+        "entry_time": "2026-12-19T07:27:00+00:00",
+        "exit_time": "2026-12-19T10:21:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.07080103359172757,
+        "pnl_usdt": -0.0012911259967456346,
+        "balance_after": 1.8223065409396206,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 23.091860143780078,
+        "rsi_at_entry": 22.293046133604776,
+        "paper": true
       }
     ]
   },
   "BATUSDT": {
-    "balance_usdt": 1.6408486980294743,
+    "balance_usdt": 1.6320895666632151,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -992021,13 +994109,31 @@
         "adx_at_entry": 7.142857142857143,
         "rsi_at_entry": 0.0,
         "paper": true
+      },
+      {
+        "symbol": "BATUSDT",
+        "side": "LONG",
+        "entry_price": 0.0689,
+        "exit_price": 0.06867,
+        "entry_ts": 1797677820000,
+        "exit_ts": 1797679020000,
+        "entry_time": "2026-12-19T10:57:00+00:00",
+        "exit_time": "2026-12-19T11:17:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.533817126269968,
+        "pnl_usdt": -0.008759131366259165,
+        "balance_after": 1.6320895666632151,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 7.142857142857143,
+        "rsi_at_entry": 0.0,
+        "paper": true
       }
     ]
   },
   "MINAUSDT": {
-    "balance_usdt": 0.9165067102060978,
+    "balance_usdt": 0.9044755211963207,
     "starting_capital": 2.903225806451613,
-    "last_processed_ts": 1797666120000,
+    "last_processed_ts": 1797687300000,
     "position": null,
     "trades": [
       {
@@ -1001136,6 +1003242,78 @@
         "exit_reason": "\u0446\u0435\u043b\u044c",
         "adx_at_entry": 10.719577100642267,
         "rsi_at_entry": 27.73740456911102,
+        "paper": true
+      },
+      {
+        "symbol": "MINAUSDT",
+        "side": "LONG",
+        "entry_price": 0.0386,
+        "exit_price": 0.0384,
+        "entry_ts": 1797677280000,
+        "exit_ts": 1797677460000,
+        "entry_time": "2026-12-19T10:48:00+00:00",
+        "exit_time": "2026-12-19T10:51:00+00:00",
+        "bars_held": 3,
+        "pnl_pct": -0.7181347150259216,
+        "pnl_usdt": -0.006581752851531952,
+        "balance_after": 0.9099249573545658,
+        "exit_reason": "\u0441\u0442\u043e\u043f",
+        "adx_at_entry": 23.462049579009292,
+        "rsi_at_entry": 14.970630280797067,
+        "paper": true
+      },
+      {
+        "symbol": "MINAUSDT",
+        "side": "LONG",
+        "entry_price": 0.03857,
+        "exit_price": 0.03852,
+        "entry_ts": 1797680100000,
+        "exit_ts": 1797681120000,
+        "entry_time": "2026-12-19T11:35:00+00:00",
+        "exit_time": "2026-12-19T11:52:00+00:00",
+        "bars_held": 17,
+        "pnl_pct": -0.329634430904852,
+        "pnl_usdt": -0.0029994259548369318,
+        "balance_after": 0.9069255313997289,
+        "exit_reason": "\u0441\u0442\u043e\u043f",
+        "adx_at_entry": 11.5012167171988,
+        "rsi_at_entry": 32.0062416702262,
+        "paper": true
+      },
+      {
+        "symbol": "MINAUSDT",
+        "side": "LONG",
+        "entry_price": 0.03852,
+        "exit_price": 0.03858,
+        "entry_ts": 1797681240000,
+        "exit_ts": 1797681300000,
+        "entry_time": "2026-12-19T11:54:00+00:00",
+        "exit_time": "2026-12-19T11:55:00+00:00",
+        "bars_held": 1,
+        "pnl_pct": -0.04423676012459893,
+        "pnl_usdt": -0.0004011944718339544,
+        "balance_after": 0.9065243369278949,
+        "exit_reason": "\u0446\u0435\u043b\u044c",
+        "adx_at_entry": 12.669311919211903,
+        "rsi_at_entry": 14.330499075235338,
+        "paper": true
+      },
+      {
+        "symbol": "MINAUSDT",
+        "side": "LONG",
+        "entry_price": 0.03845,
+        "exit_price": 0.03844,
+        "entry_ts": 1797681600000,
+        "exit_ts": 1797682800000,
+        "entry_time": "2026-12-19T12:00:00+00:00",
+        "exit_time": "2026-12-19T12:20:00+00:00",
+        "bars_held": 20,
+        "pnl_pct": -0.22600780234069215,
+        "pnl_usdt": -0.0020488157315742273,
+        "balance_after": 0.9044755211963207,
+        "exit_reason": "\u0442\u0430\u0439\u043c\u0430\u0443\u0442",
+        "adx_at_entry": 20.810958735435747,
+        "rsi_at_entry": 22.43306532943987,
         "paper": true
       }
     ]
