@@ -5,13 +5,13 @@
 63.6% монет в плюсе на test). Капитал поровну разбит на 100 монет,
 каждая торгуется независимо одинаковыми правилами.
 
-Последняя проверка: **2026-12-20 00:50:59 UTC**
+Последняя проверка: **2026-12-20 06:09:34 UTC**
 
 ## Портфель
 
 | Стартовый капитал | Текущий | Результат |
 |---|---|---|
-| 300.00 USDT | 304.6728 USDT | +1.56% |
+| 300.00 USDT | 304.9802 USDT | +1.66% |
 
 ## По монетам
 
@@ -32,11 +32,11 @@
 | PEPEUSDT | +18.85% | 9 | LONG @ 0.0000 |
 | EDGEUSDT | +16.90% | 6 | LONG @ 0.2125 |
 | ZKUSDT | +14.58% | 3 | — |
+| EIGENUSDT | +13.12% | 5 | — |
 | PENGUUSDT | +12.13% | 4 | — |
 | ZROUSDT | +11.71% | 6 | — |
 | TRUMPUSDT | +10.93% | 8 | — |
 | MORPHOUSDT | +10.70% | 2 | — |
-| INJUSDT | +9.14% | 6 | LONG @ 5.2070 |
 | SNXUSDT | +9.06% | 6 | — |
 | KITEUSDT | +8.79% | 8 | — |
 | JASMYUSDT | +8.47% | 4 | — |
@@ -44,13 +44,15 @@
 | ZAMAUSDT | +7.48% | 7 | LONG @ 0.0361 |
 | AIUSDT | +7.26% | 7 | — |
 | POLUSDT | +7.22% | 5 | — |
+| METUSDT | +7.05% | 7 | — |
 | RENDERUSDT | +6.97% | 6 | — |
 | AVAXUSDT | +6.84% | 5 | — |
-| ENAUSDT | +6.64% | 7 | LONG @ 0.1298 |
+| ENAUSDT | +6.68% | 8 | — |
 | TAOUSDT | +6.18% | 5 | — |
 | CHZUSDT | +5.72% | 2 | — |
 | JTOUSDT | +5.40% | 4 | — |
 | LDOUSDT | +5.31% | 3 | LONG @ 0.2114 |
+| INJUSDT | +5.25% | 7 | — |
 | PENDLEUSDT | +4.90% | 1 | LONG @ 0.9640 |
 | WIFUSDT | +4.54% | 7 | — |
 | UNIUSDT | +3.97% | 5 | LONG @ 4.5690 |
@@ -65,17 +67,14 @@
 | HYPEUSDT | +0.25% | 6 | — |
 | GRTUSDT | +0.00% | 0 | — |
 | EGLDUSDT | +0.00% | 0 | — |
-| EIGENUSDT | -0.33% | 4 | LONG @ 0.0723 |
 | VIRTUALUSDT | -0.63% | 4 | — |
 | BNBUSDT | -0.67% | 4 | — |
-| METUSDT | -1.12% | 6 | LONG @ 0.1536 |
 | BONKUSDT | -1.22% | 8 | LONG @ 0.0000 |
 | SOLUSDT | -1.40% | 5 | — |
 | PAXGUSDT | -1.93% | 6 | — |
 | CRVUSDT | -2.05% | 3 | — |
 | 1INCHUSDT | -2.41% | 5 | — |
 | CAKEUSDT | -2.70% | 6 | — |
-| ICPUSDT | -3.06% | 6 | LONG @ 1.5890 |
 | FETUSDT | -3.22% | 5 | — |
 | NEARUSDT | -4.10% | 5 | — |
 | ZENUSDT | -4.14% | 2 | — |
@@ -85,10 +84,11 @@
 | ETHUSDT | -6.57% | 4 | — |
 | WLFIUSDT | -6.67% | 7 | — |
 | COMPUSDT | -6.90% | 6 | — |
+| ICPUSDT | -7.10% | 7 | — |
 | 2ZUSDT | -7.86% | 8 | — |
 | KMNOUSDT | -8.15% | 7 | LONG @ 0.0176 |
 | DOGEUSDT | -8.20% | 5 | — |
-| VETUSDT | -8.73% | 4 | — |
+| VETUSDT | -8.73% | 4 | LONG @ 0.0048 |
 | BCHUSDT | -8.97% | 7 | — |
 | AAVEUSDT | -9.76% | 6 | — |
 | FARTCOINUSDT | -9.77% | 6 | — |
@@ -112,10 +112,10 @@
 | LTCUSDT | -18.20% | 6 | — |
 | XPLUSDT | -19.02% | 5 | — |
 | GLMUSDT | -19.30% | 6 | — |
-| SKRUSDT | -20.85% | 9 | LONG @ 0.0096 |
 | ALGOUSDT | -22.76% | 9 | LONG @ 0.1026 |
 | ETHFIUSDT | -22.93% | 7 | — |
 | RAYUSDT | -23.46% | 7 | LONG @ 1.2520 |
+| SKRUSDT | -24.33% | 10 | — |
 | ZECUSDT | -25.02% | 8 | — |
 
 Лог сделок — [trend_paper_trades_log.jsonl](trend_paper_trades_log.jsonl).
