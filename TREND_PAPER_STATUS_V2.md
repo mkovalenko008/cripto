@@ -5,13 +5,13 @@
 63.6% монет в плюсе на test). Капитал поровну разбит на 100 монет,
 каждая торгуется независимо одинаковыми правилами.
 
-Последняя проверка: **2026-12-23 02:10:53 UTC**
+Последняя проверка: **2026-12-23 09:50:12 UTC**
 
 ## Портфель
 
 | Стартовый капитал | Текущий | Результат |
 |---|---|---|
-| 300.00 USDT | 303.6143 USDT | +1.20% |
+| 300.00 USDT | 302.6772 USDT | +0.89% |
 
 ## По монетам
 
@@ -22,16 +22,15 @@
 | AEROUSDT | +38.70% | 5 | — |
 | SUSDT | +37.39% | 9 | — |
 | SEIUSDT | +37.12% | 6 | — |
-| APTUSDT | +33.03% | 2 | LONG @ 0.3536 |
 | HBARUSDT | +29.92% | 6 | — |
+| APTUSDT | +28.70% | 3 | — |
 | WLDUSDT | +28.46% | 8 | — |
-| SUIUSDT | +23.17% | 3 | LONG @ 0.5874 |
 | APEUSDT | +22.76% | 7 | — |
 | GRASSUSDT | +20.21% | 8 | — |
+| SUIUSDT | +17.76% | 4 | — |
 | ARBUSDT | +16.21% | 4 | — |
 | ZKUSDT | +14.58% | 3 | — |
 | PEPEUSDT | +13.82% | 10 | — |
-| EIGENUSDT | +13.12% | 5 | LONG @ 0.0743 |
 | ZROUSDT | +11.71% | 6 | — |
 | TRUMPUSDT | +10.93% | 8 | — |
 | MORPHOUSDT | +10.70% | 2 | — |
@@ -41,10 +40,10 @@
 | KITEUSDT | +8.79% | 8 | — |
 | JASMYUSDT | +8.47% | 4 | LONG @ 0.0027 |
 | AXSUSDT | +8.24% | 4 | LONG @ 0.5166 |
+| EIGENUSDT | +8.03% | 6 | — |
 | AIUSDT | +7.26% | 7 | — |
 | POLUSDT | +7.22% | 5 | LONG @ 0.0579 |
 | METUSDT | +7.05% | 7 | — |
-| AVAXUSDT | +6.84% | 5 | LONG @ 5.8500 |
 | ENAUSDT | +6.68% | 8 | — |
 | SNXUSDT | +6.60% | 7 | — |
 | TAOUSDT | +6.18% | 5 | — |
@@ -53,6 +52,7 @@
 | INJUSDT | +5.25% | 7 | — |
 | MINAUSDT | +3.92% | 3 | — |
 | ZAMAUSDT | +3.39% | 8 | — |
+| AVAXUSDT | +3.39% | 6 | — |
 | ATOMUSDT | +3.31% | 5 | LONG @ 0.9150 |
 | RENDERUSDT | +3.27% | 7 | — |
 | DOTUSDT | +2.20% | 6 | — |
@@ -78,7 +78,6 @@
 | TIAUSDT | -2.93% | 5 | — |
 | FETUSDT | -3.22% | 5 | — |
 | BONKUSDT | -4.06% | 9 | — |
-| NEARUSDT | -4.10% | 5 | LONG @ 2.2600 |
 | ZENUSDT | -4.14% | 2 | — |
 | STXUSDT | -5.91% | 8 | LONG @ 0.1913 |
 | ETHUSDT | -6.57% | 4 | — |
@@ -87,6 +86,7 @@
 | ICPUSDT | -7.10% | 7 | — |
 | 2ZUSDT | -7.86% | 8 | — |
 | DOGEUSDT | -8.20% | 5 | — |
+| NEARUSDT | -8.70% | 6 | — |
 | KMNOUSDT | -9.59% | 8 | LONG @ 0.0164 |
 | AAVEUSDT | -9.76% | 6 | — |
 | FARTCOINUSDT | -9.77% | 6 | LONG @ 0.0665 |
@@ -116,6 +116,6 @@
 | ETHFIUSDT | -22.93% | 7 | — |
 | RAYUSDT | -23.55% | 8 | — |
 | SKRUSDT | -24.33% | 10 | LONG @ 0.0086 |
-| ZECUSDT | -25.02% | 8 | LONG @ 808.0700 |
+| ZECUSDT | -33.37% | 9 | — |
 
 Лог сделок — [trend_paper_trades_log.jsonl](trend_paper_trades_log.jsonl).
